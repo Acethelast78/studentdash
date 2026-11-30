@@ -1,7 +1,7 @@
 {
-  "last_synced_time": "03:19 PM",
-  "last_synced_full": "30-Nov-2026 03:19 PM IST",
-  "total_sessions": 356,
+  "last_synced_time": "04:52 AM",
+  "last_synced_full": "01-Dec-2026 04:52 AM IST",
+  "total_sessions": 362,
   "data": [
     {
       "sessionId": "3139b71e-9f37-4d90-b18b-1cd3e52aa58a",
@@ -8932,6 +8932,318 @@
           "id": "f2cccad4-ae35-4232-a666-2ec91c74559f",
           "sectionName": "F",
           "sectionCode": "BD25-5-F"
+        }
+      ]
+    },
+    {
+      "sessionId": "f87cc1b0-31c2-410a-a4ed-4f4df03b0247",
+      "classDate": "2026-12-15",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "e4fcd00e-7584-4d66-8bf4-4ec61f4a3695",
+      "startTime": "10:20:00",
+      "endTime": "11:50:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "4f831f2b-cbff-4683-818d-e5c2d7f9b1ce",
+        "courseName": "International Financial Management",
+        "courseCode": "IFM"
+      },
+      "courseOfferId": "5be9d32c-30f0-445c-a321-e65ce061b8a7",
+      "courseOfferCode": "IFMBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "8b71de27-e1aa-4380-a8a8-f2ad7b47e375",
+        "prefix": "Dr.",
+        "userId": "ed5da99d-5799-4dc7-a3c0-a509cc30afdb",
+        "firstName": "Trilochan",
+        "middleName": null,
+        "lastName": "Tripathy"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "aacfb3ea-f706-423f-b62f-d1197de4325e",
+      "classDate": "2026-12-15",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "e4fcd00e-7584-4d66-8bf4-4ec61f4a3695",
+      "startTime": "12:10:00",
+      "endTime": "13:40:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "4f831f2b-cbff-4683-818d-e5c2d7f9b1ce",
+        "courseName": "International Financial Management",
+        "courseCode": "IFM"
+      },
+      "courseOfferId": "5be9d32c-30f0-445c-a321-e65ce061b8a7",
+      "courseOfferCode": "IFMBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "8b71de27-e1aa-4380-a8a8-f2ad7b47e375",
+        "prefix": "Dr.",
+        "userId": "ed5da99d-5799-4dc7-a3c0-a509cc30afdb",
+        "firstName": "Trilochan",
+        "middleName": null,
+        "lastName": "Tripathy"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "854524af-c4e6-44ec-a23b-352eb4457cf3",
+      "classDate": "2026-12-16",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "e4fcd00e-7584-4d66-8bf4-4ec61f4a3695",
+      "startTime": "10:20:00",
+      "endTime": "11:50:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "4f831f2b-cbff-4683-818d-e5c2d7f9b1ce",
+        "courseName": "International Financial Management",
+        "courseCode": "IFM"
+      },
+      "courseOfferId": "5be9d32c-30f0-445c-a321-e65ce061b8a7",
+      "courseOfferCode": "IFMBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "8b71de27-e1aa-4380-a8a8-f2ad7b47e375",
+        "prefix": "Dr.",
+        "userId": "ed5da99d-5799-4dc7-a3c0-a509cc30afdb",
+        "firstName": "Trilochan",
+        "middleName": null,
+        "lastName": "Tripathy"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "a7ef9b79-8d95-4ba3-96dc-bb3d514459c8",
+      "classDate": "2026-12-16",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "e4fcd00e-7584-4d66-8bf4-4ec61f4a3695",
+      "startTime": "12:10:00",
+      "endTime": "13:40:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "4f831f2b-cbff-4683-818d-e5c2d7f9b1ce",
+        "courseName": "International Financial Management",
+        "courseCode": "IFM"
+      },
+      "courseOfferId": "5be9d32c-30f0-445c-a321-e65ce061b8a7",
+      "courseOfferCode": "IFMBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "8b71de27-e1aa-4380-a8a8-f2ad7b47e375",
+        "prefix": "Dr.",
+        "userId": "ed5da99d-5799-4dc7-a3c0-a509cc30afdb",
+        "firstName": "Trilochan",
+        "middleName": null,
+        "lastName": "Tripathy"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "3c4f8aa9-94ff-4531-a825-0c252d810729",
+      "classDate": "2026-12-17",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "e4fcd00e-7584-4d66-8bf4-4ec61f4a3695",
+      "startTime": "10:20:00",
+      "endTime": "11:50:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "4f831f2b-cbff-4683-818d-e5c2d7f9b1ce",
+        "courseName": "International Financial Management",
+        "courseCode": "IFM"
+      },
+      "courseOfferId": "5be9d32c-30f0-445c-a321-e65ce061b8a7",
+      "courseOfferCode": "IFMBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "8b71de27-e1aa-4380-a8a8-f2ad7b47e375",
+        "prefix": "Dr.",
+        "userId": "ed5da99d-5799-4dc7-a3c0-a509cc30afdb",
+        "firstName": "Trilochan",
+        "middleName": null,
+        "lastName": "Tripathy"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "3c5c7ad6-a065-44eb-9a4f-49ec98b88d73",
+      "classDate": "2026-12-18",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "e4fcd00e-7584-4d66-8bf4-4ec61f4a3695",
+      "startTime": "10:20:00",
+      "endTime": "11:50:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "4f831f2b-cbff-4683-818d-e5c2d7f9b1ce",
+        "courseName": "International Financial Management",
+        "courseCode": "IFM"
+      },
+      "courseOfferId": "5be9d32c-30f0-445c-a321-e65ce061b8a7",
+      "courseOfferCode": "IFMBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "8b71de27-e1aa-4380-a8a8-f2ad7b47e375",
+        "prefix": "Dr.",
+        "userId": "ed5da99d-5799-4dc7-a3c0-a509cc30afdb",
+        "firstName": "Trilochan",
+        "middleName": null,
+        "lastName": "Tripathy"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
         }
       ]
     },
