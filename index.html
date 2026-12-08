@@ -1901,6 +1901,9 @@ body.dark-theme .cc-SMK, .dark-theme .cc-SMK { background: rgba(234, 179, 8, 0.2
     border-color: var(--grid-border, var(--border)) !important;
     border-radius: var(--radius-card, 12px) !important;
   }
+  body.custom-theme .tt-grid-container:not(.transposed-view) {
+    padding-left: 0 !important;
+  }
   body.custom-theme .tt-grid-header {
     background-color: var(--bg) !important;
     background-image: linear-gradient(var(--cell-header-bg, var(--sticky-surface)), var(--cell-header-bg, var(--sticky-surface))) !important;
@@ -1923,6 +1926,7 @@ body.dark-theme .cc-SMK, .dark-theme .cc-SMK { background: rgba(234, 179, 8, 0.2
   }
   body.custom-theme .tt-time-col-header,
   body.custom-theme .tt-time-cell,
+  body.custom-theme .tt-time-cell.sticky-col,
   body.custom-theme .tt-grid.transposed .tt-time-cell.sticky-col {
     background-color: var(--bg) !important;
     background-image: linear-gradient(var(--sticky-surface), var(--sticky-surface)) !important;
@@ -1931,7 +1935,17 @@ body.dark-theme .cc-SMK, .dark-theme .cc-SMK { background: rgba(234, 179, 8, 0.2
     border-radius: var(--radius-block, 8px) !important;
     z-index: 20 !important;
   }
+  body.custom-theme .tt-grid-header.tt-time-col-header.sticky-col,
+  body.custom-theme .tt-time-col-header.sticky-col,
+  body.custom-theme .tt-time-cell.sticky-col {
+    border-top-left-radius: 0 !important;
+    border-bottom-left-radius: 0 !important;
+    box-shadow: -6px 0 0 var(--bg), 3px 0 8px rgba(0, 0, 0, 0.08) !important;
+  }
+  body.custom-theme .tt-grid-header.tt-time-col-header.sticky-col,
   body.custom-theme .tt-time-col-header.sticky-col {
+    background-color: var(--bg) !important;
+    background-image: linear-gradient(var(--sticky-surface), var(--sticky-surface)) !important;
     z-index: 35 !important;
   }
   body.custom-theme .tt-grid.transposed .tt-grid-header.sticky-col {
