@@ -1,17 +1,19 @@
 #!/usr/bin/env python3
 """
-XL ERP Timetable Multi-Student Sync Utility (5 Students Coverage)
-Fetches complete Term 5 timetable data by authenticating the 5 designated student accounts:
-  1. Akhilesh K S   (B25344)
-  2. Akshat Jain     (B25381)
-  3. Pradeep Kumar Dey (B25420)
-  4. Anjali Jain     (B25324)
-  5. Dhruv Aggarwal  (B25362)
+XL ERP Timetable Multi-Student Sync Utility (7 Students Coverage - Term 6)
+Fetches complete Term 6 timetable data by authenticating the 7 designated student accounts:
+  1. Abhishek Pratap Singh Rajawat (B25323)
+  2. Akshat Jain                   (B25381)
+  3. Pradeep Kumar Dey             (B25420)
+  4. Anya Jain                     (B25326)
+  5. Dhruv Aggarwal                (B25362)
+  6. Sarang Prashant Bendre        (B25336)
+  7. Aditya Bhattacharya           (B25303)
 
 Combines genuine ERP sessions from all students, deduplicates them, and exports to:
-  - term5_schedule.json (raw API format)
-  - term5_timetable.csv (Google Sheets layout format)
-  - index.html (embedded offline fallback)
+  - term6_schedule.json (raw API format)
+  - term6_timetable.csv (Google Sheets layout format)
+  - index.html (embedded offline fallback TERM6_DEFAULT_CSV)
 """
 
 import sys
@@ -34,11 +36,11 @@ API_BASE_URL = "https://xlerp.xlri.ac.in/api/v1"
 LOGIN_URL = f"{API_BASE_URL}/auth/login"
 SCHEDULE_ENDPOINT = f"{API_BASE_URL}/schedule/my-schedule/student"
 
-DEFAULT_START_DATE = "2026-09-11"
-DEFAULT_END_DATE = "2026-12-31"
+DEFAULT_START_DATE = "2026-12-14"
+DEFAULT_END_DATE = "2027-02-28"
 
-CSV_OUTPUT_NAME = "term5_timetable.csv"
-JSON_OUTPUT_NAME = "term5_schedule.json"
+CSV_OUTPUT_NAME = "term6_timetable.csv"
+JSON_OUTPUT_NAME = "term6_schedule.json"
 
 TIME_SLOTS = [
     "8:00 AM",
@@ -51,121 +53,133 @@ TIME_SLOTS = [
     "08:00 To 9:30PM"
 ]
 
-# Designated 5 Students Metadata
+# Designated 7 Students Metadata (100% Term 6 Subject & Section Coverage)
 STUDENTS_CONFIG = [
-    {"slot": 1, "name": "Akhilesh K S", "sid": "B25344", "key": "STUDENT_1"},
+    {"slot": 1, "name": "Abhishek Pratap Singh Rajawat", "sid": "B25323", "key": "STUDENT_1"},
     {"slot": 2, "name": "Akshat Jain", "sid": "B25381", "key": "STUDENT_2"},
     {"slot": 3, "name": "Pradeep Kumar Dey", "sid": "B25420", "key": "STUDENT_3"},
-    {"slot": 4, "name": "Anjali Jain", "sid": "B25324", "key": "STUDENT_4"},
+    {"slot": 4, "name": "Anya Jain", "sid": "B25326", "key": "STUDENT_4"},
     {"slot": 5, "name": "Dhruv Aggarwal", "sid": "B25362", "key": "STUDENT_5"},
+    {"slot": 6, "name": "Sarang Prashant Bendre", "sid": "B25336", "key": "STUDENT_6"},
+    {"slot": 7, "name": "Aditya Bhattacharya", "sid": "B25303", "key": "STUDENT_7"},
 ]
 
-# Master Term 5 Course Information & Teaching Assistants (TA)
-MASTER_TERM5_COURSES = {
-    'FME': {
-        'code': 'FMEBD25-5',
-        'name': 'Financial Modeling using Excel',
-        'faculty': 'Prof. Pitabas Mohanty',
-        'ta': 'Manjula Siby & Shubham Singh'
-    },
-    'OMCR': {
-        'code': 'OMCRBD25-5',
-        'name': 'Omnichannel Retailing',
-        'faculty': 'Dr. Smitu Malhotra',
-        'ta': 'Tuhina Nandi'
-    },
-    'DBF': {
-        'code': 'DBFBD25-5',
-        'name': 'Demand and Business Forecasting',
-        'faculty': 'Dr. Amitava Mukherjee',
-        'ta': 'Tuhina Nandi'
-    },
-    'BDM': {
-        'code': 'BDMBD25-5',
-        'name': 'Brand Management',
-        'faculty': 'Dr Madhu Mandal',
-        'ta': 'Vanshika Saluja'
-    },
-    'SDM': {
-        'code': 'SDMBD25-5',
-        'name': 'Sales and Distribution Management',
-        'faculty': 'Dr. Sanjeev Varshney',
-        'ta': 'Anjelina Mundu & Shikha Dhandhi'
-    },
-    'GCD': {
-        'code': 'GCDBD25-5',
-        'name': 'Gales of Creative Destruction - Managing Innovation',
-        'faculty': 'Dr Faisal Mohammad Ahsan',
-        'ta': 'Chandrima Das Gupta'
-    },
-    'PCGM': {
-        'code': 'PCGMBD25-5',
-        'name': 'Pricing Management',
-        'faculty': 'Dr. Narasimhan Rajkumar',
-        'ta': 'Tuhina Nandi'
-    },
-    'VCPE': {
-        'code': 'VCPEBD25-5',
-        'name': 'Venture Capital & Private Equity',
-        'faculty': 'Mr Venkatesh Bangaruswamy',
-        'ta': 'Souparna Biswas'
-    },
-    'SAPM': {
-        'code': 'SAPMBD25-5',
-        'name': 'Security Analysis and Portfolio Management',
-        'faculty': 'Dr. Prantik Ray',
-        'ta': 'Shubham Singh'
-    },
-    'IMCE': {
-        'code': 'IMCEBD25-5',
-        'name': 'International Business Models for the Circular Economy',
-        'faculty': 'Dr. Sanchayan Nath',
-        'ta': 'Souparna Biswas'
-    },
-    'MST': {
-        'code': 'MSTBD25-5',
-        'name': 'Managing Strategic Transformation',
+# Master Term 6 Course Information & Teaching Assistants (TA)
+MASTER_TERM6_COURSES = {
+    'ASP': {
+        'code': 'ASPBD25-6',
+        'name': 'Advertising and Sales Promotion',
         'faculty': '',
-        'ta': 'Tuhina Nandi'
+        'ta': ''
     },
-    'B2B': {
-        'code': 'B2BBD25-5',
-        'name': 'Business to Business Marketing',
+    'ENV': {
+        'code': 'ENVBD25-6',
+        'name': 'Entrepreneurship and New Ventures',
         'faculty': '',
-        'ta': 'Neha Minz & Shikha Dhandhi'
+        'ta': ''
+    },
+    'ERP': {
+        'code': 'ERPBD25-6',
+        'name': 'Enterprise Resource Planning',
+        'faculty': 'Prof Atanu Ghosh',
+        'ta': ''
+    },
+    'FAPC': {
+        'code': 'FAPCBD25-6',
+        'name': 'Financial Analysis, Planning and Control',
+        'faculty': 'Dr Santoshkumar Sangem',
+        'ta': ''
+    },
+    'IFM': {
+        'code': 'IFMBD25-6',
+        'name': 'International Financial Management',
+        'faculty': 'Dr. Trilochan Tripathy',
+        'ta': ''
+    },
+    'INL': {
+        'code': 'INLBD25-6',
+        'name': 'International Logistics',
+        'faculty': '',
+        'ta': ''
+    },
+    'MASD': {
+        'code': 'MASDBD25-6',
+        'name': 'Marketing Analytics: Storytelling with Data',
+        'faculty': 'Dr. Giridhar Ramachandran',
+        'ta': ''
+    },
+    'MI4E': {
+        'code': 'MI4EBD25-6',
+        'name': 'Managing Industry 4.0 Ecosystem',
+        'faculty': '',
+        'ta': ''
+    },
+    'MKCI': {
+        'code': 'MKCIBD25-6',
+        'name': 'Marketing of Creative Industries',
+        'faculty': '',
+        'ta': ''
+    },
+    'PPC': {
+        'code': 'PPCBD25-6',
+        'name': 'Production Planning and Control',
+        'faculty': '',
+        'ta': ''
+    },
+    'SFCR': {
+        'code': 'SFCRBD25-6',
+        'name': 'Sustainable Finance and Climate Risk',
+        'faculty': '',
+        'ta': ''
+    },
+    'SIS': {
+        'code': 'SISBD25-6',
+        'name': 'Strategy Implementation through Simulation',
+        'faculty': '',
+        'ta': ''
+    },
+    'SMK': {
+        'code': 'SMKBD25-6',
+        'name': 'Services Marketing Management',
+        'faculty': '',
+        'ta': ''
     }
 }
 
 def get_course_key(code_or_name):
-    """Normalize code or name to identify course key."""
+    """Normalize code or name to identify Term 6 course key."""
     if not code_or_name:
         return ""
     text = str(code_or_name).upper()
-    for k in ['FME', 'OMCR', 'DBF', 'BDM', 'SDM', 'GCD', 'PCGM', 'VCPE', 'SAPM', 'IMCE', 'MST', 'B2B']:
-        if k in text:
+    for k in ['ASP', 'ENV', 'ERP', 'FAPC', 'IFM', 'INL', 'MASD', 'MI4E', 'MKCI', 'PPC', 'SFCR', 'SIS', 'SMK']:
+        if re.search(r'\b' + k + r'(?:BD\d*-\d*)?\b', text):
             return k
-    if 'CIRCULAR' in text:
-        return 'IMCE'
-    if 'BRAND' in text:
-        return 'BDM'
-    if 'PRICING' in text:
-        return 'PCGM'
-    if 'GALES' in text or 'CREATIVE DESTRUCTION' in text:
-        return 'GCD'
-    if 'DEMAND' in text or 'FORECASTING' in text:
-        return 'DBF'
-    if 'FINANCIAL MODEL' in text:
-        return 'FME'
-    if 'SALES' in text or 'DISTRIBUTION' in text:
-        return 'SDM'
-    if 'VENTURE' in text or 'PRIVATE EQUITY' in text:
-        return 'VCPE'
-    if 'SECURITY ANALYSIS' in text or 'PORTFOLIO' in text:
-        return 'SAPM'
-    if 'STRATEGIC TRANSFORMATION' in text:
-        return 'MST'
-    if 'OMNICHANNEL' in text or 'RETAIL' in text:
-        return 'OMCR'
+    if 'ADVERTISING' in text or 'SALES PROMOTION' in text:
+        return 'ASP'
+    if 'ENTREPRENEURSHIP' in text or 'NEW VENTURES' in text:
+        return 'ENV'
+    if 'ENTERPRISE RESOURCE' in text:
+        return 'ERP'
+    if 'FINANCIAL ANALYSIS' in text or 'PLANNING AND CONTROL' in text:
+        return 'FAPC'
+    if 'INTERNATIONAL FINANCIAL' in text:
+        return 'IFM'
+    if 'INTERNATIONAL LOGISTICS' in text:
+        return 'INL'
+    if 'MARKETING ANALYTICS' in text or 'STORYTELLING' in text:
+        return 'MASD'
+    if 'INDUSTRY 4.0' in text or 'ECOSYSTEM' in text:
+        return 'MI4E'
+    if 'CREATIVE INDUSTRIES' in text:
+        return 'MKCI'
+    if 'PRODUCTION PLANNING' in text:
+        return 'PPC'
+    if 'SUSTAINABLE FINANCE' in text or 'CLIMATE RISK' in text:
+        return 'SFCR'
+    if 'STRATEGY IMPLEMENTATION' in text or 'SIMULATION' in text:
+        return 'SIS'
+    if 'SERVICES MARKETING' in text:
+        return 'SMK'
     return ""
 
 def match_time_to_slot_idx(time_str):
@@ -394,8 +408,8 @@ def convert_sessions_to_csv(sessions, out_csv_path=CSV_OUTPUT_NAME):
     """Convert genuine ERP schedule JSON to Google Sheets layout CSV."""
     course_metadata = {}
     
-    # Pre-populate all 12 known Term 5 courses with their master faculty and TA details
-    for k, m in MASTER_TERM5_COURSES.items():
+    # Pre-populate all 13 known Term 6 courses with their master faculty and TA details
+    for k, m in MASTER_TERM6_COURSES.items():
         course_metadata[m['code']] = {
             'code': m['code'],
             'name': m['name'],
@@ -407,19 +421,19 @@ def convert_sessions_to_csv(sessions, out_csv_path=CSV_OUTPUT_NAME):
         course = s.get('course', {})
         code = course.get('courseCode', '') or ''
         name = course.get('courseName', '') or code
-        offer_code = s.get('courseOfferCode', '') or f"{code}BD25-5"
+        offer_code = s.get('courseOfferCode', '') or (f"{code}BD25-6" if code else '')
         faculty = s.get('faculty', {})
         faculty_name = f"{faculty.get('prefix', '')} {faculty.get('firstName', '')} {faculty.get('lastName', '')}".strip() if faculty else ''
         
         ckey = get_course_key(code) or get_course_key(offer_code) or get_course_key(name)
-        ta_name = MASTER_TERM5_COURSES[ckey]['ta'] if (ckey and ckey in MASTER_TERM5_COURSES) else ''
+        ta_name = MASTER_TERM6_COURSES[ckey]['ta'] if (ckey and ckey in MASTER_TERM6_COURSES) else ''
         
         # Match with master course entry if exists
         target_code = None
         if offer_code in course_metadata:
             target_code = offer_code
-        elif ckey and ckey in MASTER_TERM5_COURSES:
-            target_code = MASTER_TERM5_COURSES[ckey]['code']
+        elif ckey and ckey in MASTER_TERM6_COURSES:
+            target_code = MASTER_TERM6_COURSES[ckey]['code']
             
         if target_code and target_code in course_metadata:
             if faculty_name:
@@ -429,7 +443,7 @@ def convert_sessions_to_csv(sessions, out_csv_path=CSV_OUTPUT_NAME):
             if ta_name:
                 course_metadata[target_code]['ta'] = ta_name
         else:
-            if offer_code:
+            if offer_code and offer_code != 'BD25-6':
                 course_metadata[offer_code] = {
                     'code': offer_code,
                     'name': name,
@@ -442,6 +456,8 @@ def convert_sessions_to_csv(sessions, out_csv_path=CSV_OUTPUT_NAME):
         if not s.get('classDate') or s.get('isCancelled'):
             continue
         c_date = s['classDate']
+        if c_date < DEFAULT_START_DATE:
+            continue
         d_parts = c_date.split('-')
         if len(d_parts) != 3:
             continue
@@ -450,10 +466,10 @@ def convert_sessions_to_csv(sessions, out_csv_path=CSV_OUTPUT_NAME):
             sessions_by_date[formatted_date] = []
         sessions_by_date[formatted_date].append(s)
 
-    start_dt = date(2026, 9, 11)
+    start_dt = date(2026, 12, 14)
     
     # Dynamically determine latest class date from active sessions
-    max_session_dt = date(2026, 9, 11)
+    max_session_dt = date(2026, 12, 14)
     for s in sessions:
         if s.get('classDate') and not s.get('isCancelled'):
             try:
@@ -471,7 +487,7 @@ def convert_sessions_to_csv(sessions, out_csv_path=CSV_OUTPUT_NAME):
     curr_dt = start_dt
 
     csv_rows = []
-    csv_rows.append(["      TERM V", "", "", "", "", "", "Venue: Sec E MCR-07 , Sec F MCR-08 , Common MCR-07.", "", "", "", "", "", "", "", ""])
+    csv_rows.append(["      TERM VI", "", "", "", "", "", "Venue: Sec E MCR-07 , Sec F MCR-08 , Common MCR-07.", "", "", "", "", "", "", "", ""])
     csv_rows.append(["DAY", "Date/Time", "8:00 AM", "08:30 To 10:00 AM", "10:20 To 11:50AM", "12:10 To 1:40 PM", "02:45 to 4:15 PM", "04:30 To 6:00 PM", "06:15 To 7:45 PM", "08:00 To 9:30PM", "", "Course Code ", "Courses Name", "Faculty", "TA"])
 
     meta_list = list(course_metadata.values())
@@ -561,14 +577,14 @@ def convert_sessions_to_csv(sessions, out_csv_path=CSV_OUTPUT_NAME):
     return True
 
 def update_embedded_html(csv_content):
-    """Update TERM5_DEFAULT_CSV and sync timestamp in index.html for offline & GitHub Pages support."""
+    """Update TERM6_DEFAULT_CSV and sync timestamp in index.html for offline & GitHub Pages support."""
     fn = "index.html"
     if os.path.exists(fn):
         try:
             with open(fn, "r", encoding="utf-8") as f:
                 content = f.read()
             # 1. Update CSV
-            start_marker = "const TERM5_DEFAULT_CSV = "
+            start_marker = "const TERM6_DEFAULT_CSV = "
             end_marker = ";\n\nlet currentSelectedTerm"
             start_idx = content.find(start_marker)
             end_idx = content.find(end_marker, start_idx)
@@ -586,7 +602,7 @@ def update_embedded_html(csv_content):
             print(f"[WARN] Could not update {fn}: {e}")
 
 def main():
-    parser = argparse.ArgumentParser(description="XL ERP Timetable Multi-Student Sync Utility (5 Students)")
+    parser = argparse.ArgumentParser(description="XL ERP Timetable Multi-Student Sync Utility (7 Students)")
     
     # 5 Student credential arguments
     for cfg in STUDENTS_CONFIG:
@@ -612,7 +628,7 @@ def main():
     successful_students = []
     
     print("================================================================")
-    print("  XL ERP TIMETABLE SYNC — 5 DESIGNATED STUDENTS COVERAGE")
+    print("  XL ERP TIMETABLE SYNC — 7 DESIGNATED STUDENTS COVERAGE (TERM 6)")
     print("================================================================")
     
     for cfg in STUDENTS_CONFIG:
@@ -688,7 +704,7 @@ def main():
     with open(args.csv, "r", encoding="utf-8") as f:
         update_embedded_html(f.read())
         
-    print(f"\n[SUCCESS] Full Term 5 timetable successfully synced and saved to {args.csv}!")
+    print(f"\n[SUCCESS] Full Term 6 timetable successfully synced and saved to {args.csv}!")
 
 if __name__ == "__main__":
     main()
