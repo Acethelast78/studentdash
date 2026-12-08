@@ -1,0 +1,1567 @@
+{
+  "last_synced_time": "05:20 PM",
+  "last_synced_full": "08-Dec-2026 05:20 PM IST",
+  "total_sessions": 30,
+  "data": [
+    {
+      "sessionId": "7a6080f8-64f3-45cc-96a7-0d923ce81e58",
+      "classDate": "2026-12-22",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "28eb8c25-150e-47a9-a9a1-3359b5c16a71",
+      "startTime": "14:45:00",
+      "endTime": "16:15:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "d8937cff-e204-4efe-94f3-683bb4e42834",
+        "courseName": "Enterprise Resource Planning",
+        "courseCode": "ERP"
+      },
+      "courseOfferId": "97d68a2d-635c-44d2-84b2-be8a78c9e393",
+      "courseOfferCode": "ERPBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "6c1e2651-f978-4f55-a9f7-9be5892c4122",
+        "prefix": "Prof",
+        "userId": "92ee697e-c48b-49ce-8e6c-e8250fde566b",
+        "firstName": "Atanu",
+        "middleName": null,
+        "lastName": "Ghosh"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "147ddbe3-2446-41be-9374-2a4fdd187d0c",
+      "classDate": "2026-12-23",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "28eb8c25-150e-47a9-a9a1-3359b5c16a71",
+      "startTime": "08:30:00",
+      "endTime": "10:00:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "d8937cff-e204-4efe-94f3-683bb4e42834",
+        "courseName": "Enterprise Resource Planning",
+        "courseCode": "ERP"
+      },
+      "courseOfferId": "97d68a2d-635c-44d2-84b2-be8a78c9e393",
+      "courseOfferCode": "ERPBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "6c1e2651-f978-4f55-a9f7-9be5892c4122",
+        "prefix": "Prof",
+        "userId": "92ee697e-c48b-49ce-8e6c-e8250fde566b",
+        "firstName": "Atanu",
+        "middleName": null,
+        "lastName": "Ghosh"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "e0aa8fbd-ce46-43fe-8780-f6cabd7946f6",
+      "classDate": "2026-12-28",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "180b19c4-3f3b-48d8-b4ca-14ebcf628b88",
+      "startTime": "10:20:00",
+      "endTime": "11:50:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "edd1ba69-49b1-4e82-baab-b419082b4b0d",
+        "courseName": "Marketing Analytics: Storytelling with Data",
+        "courseCode": "MASD"
+      },
+      "courseOfferId": "3cc6839f-06c5-477d-b831-f878749e6106",
+      "courseOfferCode": "MASDBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "3b6ba593-d6b7-46e7-b416-90fe06f0a057",
+        "prefix": "Dr.",
+        "userId": "9fd47bea-017a-4d84-8457-d9b44599ba87",
+        "firstName": "Giridhar",
+        "middleName": null,
+        "lastName": "Ramachandran"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "089e213b-3f5d-426e-90ec-c129661fbbe3",
+      "classDate": "2026-12-28",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "28eb8c25-150e-47a9-a9a1-3359b5c16a71",
+      "startTime": "18:15:00",
+      "endTime": "19:45:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "d8937cff-e204-4efe-94f3-683bb4e42834",
+        "courseName": "Enterprise Resource Planning",
+        "courseCode": "ERP"
+      },
+      "courseOfferId": "97d68a2d-635c-44d2-84b2-be8a78c9e393",
+      "courseOfferCode": "ERPBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "6c1e2651-f978-4f55-a9f7-9be5892c4122",
+        "prefix": "Prof",
+        "userId": "92ee697e-c48b-49ce-8e6c-e8250fde566b",
+        "firstName": "Atanu",
+        "middleName": null,
+        "lastName": "Ghosh"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "a05be844-dc77-4518-a728-c1ee0c4c5093",
+      "classDate": "2026-12-29",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "28eb8c25-150e-47a9-a9a1-3359b5c16a71",
+      "startTime": "14:45:00",
+      "endTime": "16:15:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "d8937cff-e204-4efe-94f3-683bb4e42834",
+        "courseName": "Enterprise Resource Planning",
+        "courseCode": "ERP"
+      },
+      "courseOfferId": "97d68a2d-635c-44d2-84b2-be8a78c9e393",
+      "courseOfferCode": "ERPBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "6c1e2651-f978-4f55-a9f7-9be5892c4122",
+        "prefix": "Prof",
+        "userId": "92ee697e-c48b-49ce-8e6c-e8250fde566b",
+        "firstName": "Atanu",
+        "middleName": null,
+        "lastName": "Ghosh"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "645411dd-ede6-440a-ba35-67baa4d207ea",
+      "classDate": "2026-12-29",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "180b19c4-3f3b-48d8-b4ca-14ebcf628b88",
+      "startTime": "16:30:00",
+      "endTime": "18:00:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "edd1ba69-49b1-4e82-baab-b419082b4b0d",
+        "courseName": "Marketing Analytics: Storytelling with Data",
+        "courseCode": "MASD"
+      },
+      "courseOfferId": "3cc6839f-06c5-477d-b831-f878749e6106",
+      "courseOfferCode": "MASDBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "3b6ba593-d6b7-46e7-b416-90fe06f0a057",
+        "prefix": "Dr.",
+        "userId": "9fd47bea-017a-4d84-8457-d9b44599ba87",
+        "firstName": "Giridhar",
+        "middleName": null,
+        "lastName": "Ramachandran"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "d53bb5e7-6fa8-4dc7-af2c-cc7295981c22",
+      "classDate": "2026-12-30",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "28eb8c25-150e-47a9-a9a1-3359b5c16a71",
+      "startTime": "14:45:00",
+      "endTime": "16:15:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "d8937cff-e204-4efe-94f3-683bb4e42834",
+        "courseName": "Enterprise Resource Planning",
+        "courseCode": "ERP"
+      },
+      "courseOfferId": "97d68a2d-635c-44d2-84b2-be8a78c9e393",
+      "courseOfferCode": "ERPBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "6c1e2651-f978-4f55-a9f7-9be5892c4122",
+        "prefix": "Prof",
+        "userId": "92ee697e-c48b-49ce-8e6c-e8250fde566b",
+        "firstName": "Atanu",
+        "middleName": null,
+        "lastName": "Ghosh"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "9539edf1-1707-4070-a8a0-03311ff254a0",
+      "classDate": "2026-12-30",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "180b19c4-3f3b-48d8-b4ca-14ebcf628b88",
+      "startTime": "16:30:00",
+      "endTime": "18:00:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "edd1ba69-49b1-4e82-baab-b419082b4b0d",
+        "courseName": "Marketing Analytics: Storytelling with Data",
+        "courseCode": "MASD"
+      },
+      "courseOfferId": "3cc6839f-06c5-477d-b831-f878749e6106",
+      "courseOfferCode": "MASDBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "3b6ba593-d6b7-46e7-b416-90fe06f0a057",
+        "prefix": "Dr.",
+        "userId": "9fd47bea-017a-4d84-8457-d9b44599ba87",
+        "firstName": "Giridhar",
+        "middleName": null,
+        "lastName": "Ramachandran"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "ab6d9914-e62d-4355-98c7-8d246ab79e6d",
+      "classDate": "2026-12-14",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "0677d5e2-5264-44f7-91d8-5abf14ee21b1",
+      "startTime": "20:00:00",
+      "endTime": "21:30:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "e9c0963b-7451-427f-8c48-dac3957ca824",
+        "courseName": "Financial Analysis, Planning and Control",
+        "courseCode": "FAPC"
+      },
+      "courseOfferId": "90001e15-4e4e-41e3-8d95-9843be603fc7",
+      "courseOfferCode": "FAPCBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "9558d347-a658-4cf9-bbe2-355452150194",
+        "prefix": "Dr",
+        "userId": "45cd29fe-7653-4d5c-ab40-d3ca2125d642",
+        "firstName": "Santoshkumar",
+        "middleName": "Prakash",
+        "lastName": "Sangem"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
+      "sessionId": "f87cc1b0-31c2-410a-a4ed-4f4df03b0247",
+      "classDate": "2026-12-15",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "e4fcd00e-7584-4d66-8bf4-4ec61f4a3695",
+      "startTime": "10:20:00",
+      "endTime": "11:50:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "4f831f2b-cbff-4683-818d-e5c2d7f9b1ce",
+        "courseName": "International Financial Management",
+        "courseCode": "IFM"
+      },
+      "courseOfferId": "5be9d32c-30f0-445c-a321-e65ce061b8a7",
+      "courseOfferCode": "IFMBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "8b71de27-e1aa-4380-a8a8-f2ad7b47e375",
+        "prefix": "Dr.",
+        "userId": "ed5da99d-5799-4dc7-a3c0-a509cc30afdb",
+        "firstName": "Trilochan",
+        "middleName": null,
+        "lastName": "Tripathy"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "aacfb3ea-f706-423f-b62f-d1197de4325e",
+      "classDate": "2026-12-15",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "e4fcd00e-7584-4d66-8bf4-4ec61f4a3695",
+      "startTime": "12:10:00",
+      "endTime": "13:40:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "4f831f2b-cbff-4683-818d-e5c2d7f9b1ce",
+        "courseName": "International Financial Management",
+        "courseCode": "IFM"
+      },
+      "courseOfferId": "5be9d32c-30f0-445c-a321-e65ce061b8a7",
+      "courseOfferCode": "IFMBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "8b71de27-e1aa-4380-a8a8-f2ad7b47e375",
+        "prefix": "Dr.",
+        "userId": "ed5da99d-5799-4dc7-a3c0-a509cc30afdb",
+        "firstName": "Trilochan",
+        "middleName": null,
+        "lastName": "Tripathy"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "f601deb1-9c7b-4fe1-93e9-da29f813f091",
+      "classDate": "2026-12-15",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "0677d5e2-5264-44f7-91d8-5abf14ee21b1",
+      "startTime": "20:00:00",
+      "endTime": "21:30:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "e9c0963b-7451-427f-8c48-dac3957ca824",
+        "courseName": "Financial Analysis, Planning and Control",
+        "courseCode": "FAPC"
+      },
+      "courseOfferId": "90001e15-4e4e-41e3-8d95-9843be603fc7",
+      "courseOfferCode": "FAPCBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "9558d347-a658-4cf9-bbe2-355452150194",
+        "prefix": "Dr",
+        "userId": "45cd29fe-7653-4d5c-ab40-d3ca2125d642",
+        "firstName": "Santoshkumar",
+        "middleName": "Prakash",
+        "lastName": "Sangem"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
+      "sessionId": "854524af-c4e6-44ec-a23b-352eb4457cf3",
+      "classDate": "2026-12-16",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "e4fcd00e-7584-4d66-8bf4-4ec61f4a3695",
+      "startTime": "10:20:00",
+      "endTime": "11:50:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "4f831f2b-cbff-4683-818d-e5c2d7f9b1ce",
+        "courseName": "International Financial Management",
+        "courseCode": "IFM"
+      },
+      "courseOfferId": "5be9d32c-30f0-445c-a321-e65ce061b8a7",
+      "courseOfferCode": "IFMBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "8b71de27-e1aa-4380-a8a8-f2ad7b47e375",
+        "prefix": "Dr.",
+        "userId": "ed5da99d-5799-4dc7-a3c0-a509cc30afdb",
+        "firstName": "Trilochan",
+        "middleName": null,
+        "lastName": "Tripathy"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "a7ef9b79-8d95-4ba3-96dc-bb3d514459c8",
+      "classDate": "2026-12-16",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "e4fcd00e-7584-4d66-8bf4-4ec61f4a3695",
+      "startTime": "12:10:00",
+      "endTime": "13:40:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "4f831f2b-cbff-4683-818d-e5c2d7f9b1ce",
+        "courseName": "International Financial Management",
+        "courseCode": "IFM"
+      },
+      "courseOfferId": "5be9d32c-30f0-445c-a321-e65ce061b8a7",
+      "courseOfferCode": "IFMBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "8b71de27-e1aa-4380-a8a8-f2ad7b47e375",
+        "prefix": "Dr.",
+        "userId": "ed5da99d-5799-4dc7-a3c0-a509cc30afdb",
+        "firstName": "Trilochan",
+        "middleName": null,
+        "lastName": "Tripathy"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "3c4f8aa9-94ff-4531-a825-0c252d810729",
+      "classDate": "2026-12-17",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "e4fcd00e-7584-4d66-8bf4-4ec61f4a3695",
+      "startTime": "10:20:00",
+      "endTime": "11:50:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "4f831f2b-cbff-4683-818d-e5c2d7f9b1ce",
+        "courseName": "International Financial Management",
+        "courseCode": "IFM"
+      },
+      "courseOfferId": "5be9d32c-30f0-445c-a321-e65ce061b8a7",
+      "courseOfferCode": "IFMBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "8b71de27-e1aa-4380-a8a8-f2ad7b47e375",
+        "prefix": "Dr.",
+        "userId": "ed5da99d-5799-4dc7-a3c0-a509cc30afdb",
+        "firstName": "Trilochan",
+        "middleName": null,
+        "lastName": "Tripathy"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "1fda31bf-fd78-4a63-8fd5-c9c7c446dda1",
+      "classDate": "2026-12-17",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "e4fcd00e-7584-4d66-8bf4-4ec61f4a3695",
+      "startTime": "12:10:00",
+      "endTime": "13:40:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "4f831f2b-cbff-4683-818d-e5c2d7f9b1ce",
+        "courseName": "International Financial Management",
+        "courseCode": "IFM"
+      },
+      "courseOfferId": "5be9d32c-30f0-445c-a321-e65ce061b8a7",
+      "courseOfferCode": "IFMBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "8b71de27-e1aa-4380-a8a8-f2ad7b47e375",
+        "prefix": "Dr.",
+        "userId": "ed5da99d-5799-4dc7-a3c0-a509cc30afdb",
+        "firstName": "Trilochan",
+        "middleName": null,
+        "lastName": "Tripathy"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "66eb8d84-6b51-45e4-bb94-f3eec5d21fe7",
+      "classDate": "2026-12-17",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "0677d5e2-5264-44f7-91d8-5abf14ee21b1",
+      "startTime": "20:00:00",
+      "endTime": "21:30:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "e9c0963b-7451-427f-8c48-dac3957ca824",
+        "courseName": "Financial Analysis, Planning and Control",
+        "courseCode": "FAPC"
+      },
+      "courseOfferId": "90001e15-4e4e-41e3-8d95-9843be603fc7",
+      "courseOfferCode": "FAPCBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "9558d347-a658-4cf9-bbe2-355452150194",
+        "prefix": "Dr",
+        "userId": "45cd29fe-7653-4d5c-ab40-d3ca2125d642",
+        "firstName": "Santoshkumar",
+        "middleName": "Prakash",
+        "lastName": "Sangem"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
+      "sessionId": "8ce2cda5-b173-444a-ae30-afed22a7325d",
+      "classDate": "2026-12-18",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "0677d5e2-5264-44f7-91d8-5abf14ee21b1",
+      "startTime": "20:00:00",
+      "endTime": "21:30:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "e9c0963b-7451-427f-8c48-dac3957ca824",
+        "courseName": "Financial Analysis, Planning and Control",
+        "courseCode": "FAPC"
+      },
+      "courseOfferId": "90001e15-4e4e-41e3-8d95-9843be603fc7",
+      "courseOfferCode": "FAPCBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "9558d347-a658-4cf9-bbe2-355452150194",
+        "prefix": "Dr",
+        "userId": "45cd29fe-7653-4d5c-ab40-d3ca2125d642",
+        "firstName": "Santoshkumar",
+        "middleName": "Prakash",
+        "lastName": "Sangem"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
+      "sessionId": "84565a6c-89f1-4e52-b10f-ba676e7d53d1",
+      "classDate": "2026-12-28",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "a1f77938-0907-41d5-af5b-d48116923459",
+      "startTime": "12:10:00",
+      "endTime": "13:40:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "edd1ba69-49b1-4e82-baab-b419082b4b0d",
+        "courseName": "Marketing Analytics: Storytelling with Data",
+        "courseCode": "MASD"
+      },
+      "courseOfferId": "3cc6839f-06c5-477d-b831-f878749e6106",
+      "courseOfferCode": "MASDBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "3b6ba593-d6b7-46e7-b416-90fe06f0a057",
+        "prefix": "Dr.",
+        "userId": "9fd47bea-017a-4d84-8457-d9b44599ba87",
+        "firstName": "Giridhar",
+        "middleName": null,
+        "lastName": "Ramachandran"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
+      "sessionId": "14c51f3f-030b-41a7-8945-48a547658aee",
+      "classDate": "2026-12-29",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "a1f77938-0907-41d5-af5b-d48116923459",
+      "startTime": "14:45:00",
+      "endTime": "16:15:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "edd1ba69-49b1-4e82-baab-b419082b4b0d",
+        "courseName": "Marketing Analytics: Storytelling with Data",
+        "courseCode": "MASD"
+      },
+      "courseOfferId": "3cc6839f-06c5-477d-b831-f878749e6106",
+      "courseOfferCode": "MASDBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "3b6ba593-d6b7-46e7-b416-90fe06f0a057",
+        "prefix": "Dr.",
+        "userId": "9fd47bea-017a-4d84-8457-d9b44599ba87",
+        "firstName": "Giridhar",
+        "middleName": null,
+        "lastName": "Ramachandran"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
+      "sessionId": "8af2b9c9-2025-4b16-915b-0a07585f3d21",
+      "classDate": "2026-12-30",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "a1f77938-0907-41d5-af5b-d48116923459",
+      "startTime": "14:45:00",
+      "endTime": "16:15:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "edd1ba69-49b1-4e82-baab-b419082b4b0d",
+        "courseName": "Marketing Analytics: Storytelling with Data",
+        "courseCode": "MASD"
+      },
+      "courseOfferId": "3cc6839f-06c5-477d-b831-f878749e6106",
+      "courseOfferCode": "MASDBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "3b6ba593-d6b7-46e7-b416-90fe06f0a057",
+        "prefix": "Dr.",
+        "userId": "9fd47bea-017a-4d84-8457-d9b44599ba87",
+        "firstName": "Giridhar",
+        "middleName": null,
+        "lastName": "Ramachandran"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
+      "sessionId": "e35087d8-b820-4789-bf46-e8c7a230d779",
+      "classDate": "2026-12-22",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "e65ad6f0-8d8a-4627-8aac-372820edc4ff",
+      "startTime": "16:30:00",
+      "endTime": "18:00:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "d8937cff-e204-4efe-94f3-683bb4e42834",
+        "courseName": "Enterprise Resource Planning",
+        "courseCode": "ERP"
+      },
+      "courseOfferId": "97d68a2d-635c-44d2-84b2-be8a78c9e393",
+      "courseOfferCode": "ERPBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "6c1e2651-f978-4f55-a9f7-9be5892c4122",
+        "prefix": "Prof",
+        "userId": "92ee697e-c48b-49ce-8e6c-e8250fde566b",
+        "firstName": "Atanu",
+        "middleName": null,
+        "lastName": "Ghosh"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
+      "sessionId": "39d4fe36-33a7-4edf-b71c-3d27c9dfb0bf",
+      "classDate": "2026-12-23",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "e65ad6f0-8d8a-4627-8aac-372820edc4ff",
+      "startTime": "10:20:00",
+      "endTime": "11:50:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "d8937cff-e204-4efe-94f3-683bb4e42834",
+        "courseName": "Enterprise Resource Planning",
+        "courseCode": "ERP"
+      },
+      "courseOfferId": "97d68a2d-635c-44d2-84b2-be8a78c9e393",
+      "courseOfferCode": "ERPBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "6c1e2651-f978-4f55-a9f7-9be5892c4122",
+        "prefix": "Prof",
+        "userId": "92ee697e-c48b-49ce-8e6c-e8250fde566b",
+        "firstName": "Atanu",
+        "middleName": null,
+        "lastName": "Ghosh"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
+      "sessionId": "ea0ea4e5-e9d1-451b-80fe-49d3da29c251",
+      "classDate": "2026-12-28",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "e65ad6f0-8d8a-4627-8aac-372820edc4ff",
+      "startTime": "20:00:00",
+      "endTime": "21:30:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "d8937cff-e204-4efe-94f3-683bb4e42834",
+        "courseName": "Enterprise Resource Planning",
+        "courseCode": "ERP"
+      },
+      "courseOfferId": "97d68a2d-635c-44d2-84b2-be8a78c9e393",
+      "courseOfferCode": "ERPBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "6c1e2651-f978-4f55-a9f7-9be5892c4122",
+        "prefix": "Prof",
+        "userId": "92ee697e-c48b-49ce-8e6c-e8250fde566b",
+        "firstName": "Atanu",
+        "middleName": null,
+        "lastName": "Ghosh"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
+      "sessionId": "a0f3aa5b-1fe9-444c-b692-7608e20cb003",
+      "classDate": "2026-12-29",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "e65ad6f0-8d8a-4627-8aac-372820edc4ff",
+      "startTime": "16:30:00",
+      "endTime": "18:00:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "d8937cff-e204-4efe-94f3-683bb4e42834",
+        "courseName": "Enterprise Resource Planning",
+        "courseCode": "ERP"
+      },
+      "courseOfferId": "97d68a2d-635c-44d2-84b2-be8a78c9e393",
+      "courseOfferCode": "ERPBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "6c1e2651-f978-4f55-a9f7-9be5892c4122",
+        "prefix": "Prof",
+        "userId": "92ee697e-c48b-49ce-8e6c-e8250fde566b",
+        "firstName": "Atanu",
+        "middleName": null,
+        "lastName": "Ghosh"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
+      "sessionId": "70671ba8-9e73-4105-a29b-620e00479254",
+      "classDate": "2026-12-30",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "e65ad6f0-8d8a-4627-8aac-372820edc4ff",
+      "startTime": "16:30:00",
+      "endTime": "18:00:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "d8937cff-e204-4efe-94f3-683bb4e42834",
+        "courseName": "Enterprise Resource Planning",
+        "courseCode": "ERP"
+      },
+      "courseOfferId": "97d68a2d-635c-44d2-84b2-be8a78c9e393",
+      "courseOfferCode": "ERPBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "6c1e2651-f978-4f55-a9f7-9be5892c4122",
+        "prefix": "Prof",
+        "userId": "92ee697e-c48b-49ce-8e6c-e8250fde566b",
+        "firstName": "Atanu",
+        "middleName": null,
+        "lastName": "Ghosh"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
+      "sessionId": "dd29ef68-e33b-4d4d-ae21-240c5ab2011c",
+      "classDate": "2026-12-14",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "955a4f7c-c60c-4023-a98a-4135ddfcbd30",
+      "startTime": "18:15:00",
+      "endTime": "19:45:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "e9c0963b-7451-427f-8c48-dac3957ca824",
+        "courseName": "Financial Analysis, Planning and Control",
+        "courseCode": "FAPC"
+      },
+      "courseOfferId": "90001e15-4e4e-41e3-8d95-9843be603fc7",
+      "courseOfferCode": "FAPCBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "9558d347-a658-4cf9-bbe2-355452150194",
+        "prefix": "Dr",
+        "userId": "45cd29fe-7653-4d5c-ab40-d3ca2125d642",
+        "firstName": "Santoshkumar",
+        "middleName": "Prakash",
+        "lastName": "Sangem"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "9baa31e5-a0cd-4c45-9cd1-6601db86e6c9",
+      "classDate": "2026-12-15",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "955a4f7c-c60c-4023-a98a-4135ddfcbd30",
+      "startTime": "18:15:00",
+      "endTime": "19:45:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "e9c0963b-7451-427f-8c48-dac3957ca824",
+        "courseName": "Financial Analysis, Planning and Control",
+        "courseCode": "FAPC"
+      },
+      "courseOfferId": "90001e15-4e4e-41e3-8d95-9843be603fc7",
+      "courseOfferCode": "FAPCBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "9558d347-a658-4cf9-bbe2-355452150194",
+        "prefix": "Dr",
+        "userId": "45cd29fe-7653-4d5c-ab40-d3ca2125d642",
+        "firstName": "Santoshkumar",
+        "middleName": "Prakash",
+        "lastName": "Sangem"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "30897acb-806c-43fc-a094-cf8404a71063",
+      "classDate": "2026-12-17",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "955a4f7c-c60c-4023-a98a-4135ddfcbd30",
+      "startTime": "18:15:00",
+      "endTime": "19:45:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "e9c0963b-7451-427f-8c48-dac3957ca824",
+        "courseName": "Financial Analysis, Planning and Control",
+        "courseCode": "FAPC"
+      },
+      "courseOfferId": "90001e15-4e4e-41e3-8d95-9843be603fc7",
+      "courseOfferCode": "FAPCBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "9558d347-a658-4cf9-bbe2-355452150194",
+        "prefix": "Dr",
+        "userId": "45cd29fe-7653-4d5c-ab40-d3ca2125d642",
+        "firstName": "Santoshkumar",
+        "middleName": "Prakash",
+        "lastName": "Sangem"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "79cf5ca2-be54-489e-9fea-ed355f260523",
+      "classDate": "2026-12-18",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "955a4f7c-c60c-4023-a98a-4135ddfcbd30",
+      "startTime": "18:15:00",
+      "endTime": "19:45:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "e9c0963b-7451-427f-8c48-dac3957ca824",
+        "courseName": "Financial Analysis, Planning and Control",
+        "courseCode": "FAPC"
+      },
+      "courseOfferId": "90001e15-4e4e-41e3-8d95-9843be603fc7",
+      "courseOfferCode": "FAPCBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "9558d347-a658-4cf9-bbe2-355452150194",
+        "prefix": "Dr",
+        "userId": "45cd29fe-7653-4d5c-ab40-d3ca2125d642",
+        "firstName": "Santoshkumar",
+        "middleName": "Prakash",
+        "lastName": "Sangem"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
+        }
+      ]
+    }
+  ]
+}
