@@ -2,7 +2,7 @@ name: Automated XL ERP Timetable Sync
 
 on:
   schedule:
-    # Runs hourly at :45 past the hour IST (07:45 AM, 08:45 AM, 09:45 AM, 10:45 AM...):
+    # Runs every hour from 7:00 AM to 7:00 PM IST (01:30 to 13:30 UTC):
     - cron: '15 1-14 * * *'
   workflow_dispatch: # Allows 1-click manual trigger from GitHub website
 
@@ -22,7 +22,7 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Fetch Complete Term 5 Schedule from XL ERP (5 Students)
+      - name: Fetch Complete Term 6 Schedule from XL ERP (7 Students)
         env:
           PYTHONUNBUFFERED: "1"
           STUDENT_1_EMAIL: ${{ secrets.STUDENT_1_EMAIL }}
@@ -35,6 +35,10 @@ jobs:
           STUDENT_4_PASSWORD: ${{ secrets.STUDENT_4_PASSWORD }}
           STUDENT_5_EMAIL: ${{ secrets.STUDENT_5_EMAIL }}
           STUDENT_5_PASSWORD: ${{ secrets.STUDENT_5_PASSWORD }}
+          STUDENT_6_EMAIL: ${{ secrets.STUDENT_6_EMAIL }}
+          STUDENT_6_PASSWORD: ${{ secrets.STUDENT_6_PASSWORD }}
+          STUDENT_7_EMAIL: ${{ secrets.STUDENT_7_EMAIL }}
+          STUDENT_7_PASSWORD: ${{ secrets.STUDENT_7_PASSWORD }}
         run: |
           python sync_erp.py
 
@@ -42,10 +46,10 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add index.html term5_timetable.csv term5_schedule.json
+          git add index.html term6_timetable.csv term6_schedule.json
           if git diff --staged --quiet; then
             echo "No schedule changes detected."
           else
-            git commit -m "Auto-sync Term 5 timetable from XL ERP [skip ci]"
+            git commit -m "Auto-sync Term 6 timetable from XL ERP [skip ci]"
             git push
           fi
