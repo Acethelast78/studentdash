@@ -1901,30 +1901,48 @@ body.dark-theme .cc-SMK, .dark-theme .cc-SMK { background: rgba(234, 179, 8, 0.2
     border-color: var(--grid-border, var(--border)) !important;
     border-radius: var(--radius-card, 12px) !important;
   }
-  body.custom-theme .tt-grid-header,
-  body.custom-theme .tt-grid.transposed .tt-grid-header {
-    background: var(--cell-header-bg, var(--surface2)) !important;
+  body.custom-theme .tt-grid-header {
+    background-color: var(--bg) !important;
+    background-image: linear-gradient(var(--cell-header-bg, var(--sticky-surface)), var(--cell-header-bg, var(--sticky-surface))) !important;
     border-color: var(--grid-border, var(--border)) !important;
     color: var(--text-secondary) !important;
     border-radius: var(--radius-block, 8px) !important;
+  }
+  body.custom-theme .tt-grid.transposed .tt-grid-header {
+    background-color: var(--bg) !important;
+    background-image: linear-gradient(var(--sticky-surface), var(--sticky-surface)) !important;
+    border-color: var(--grid-border, var(--border)) !important;
+    border-top: none !important;
+    color: var(--text-primary) !important;
+    border-radius: 0 0 var(--radius-block, 8px) var(--radius-block, 8px) !important;
+    box-shadow: 0 -6px 0 var(--bg), 0 2px 6px rgba(0, 0, 0, 0.08) !important;
+    z-index: 25 !important;
   }
   body.custom-theme .tt-grid-header span {
     color: var(--text-primary) !important;
   }
   body.custom-theme .tt-time-col-header,
   body.custom-theme .tt-time-cell,
-  body.custom-theme .tt-grid.transposed .tt-grid-header.sticky-col,
   body.custom-theme .tt-grid.transposed .tt-time-cell.sticky-col {
-    background: var(--sticky-surface) !important;
+    background-color: var(--bg) !important;
+    background-image: linear-gradient(var(--sticky-surface), var(--sticky-surface)) !important;
     color: var(--text-primary) !important;
     border-color: var(--grid-border, var(--border)) !important;
     border-radius: var(--radius-block, 8px) !important;
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
-    z-index: 25 !important;
+    z-index: 20 !important;
   }
   body.custom-theme .tt-time-col-header.sticky-col {
-    z-index: 30 !important;
+    z-index: 35 !important;
+  }
+  body.custom-theme .tt-grid.transposed .tt-grid-header.sticky-col {
+    background-color: var(--bg) !important;
+    background-image: linear-gradient(var(--sticky-surface), var(--sticky-surface)) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--grid-border, var(--border)) !important;
+    border-top: none !important;
+    border-radius: 0 0 var(--radius-block, 8px) var(--radius-block, 8px) !important;
+    box-shadow: 0 -6px 0 var(--bg), 2px 2px 6px rgba(0, 0, 0, 0.08) !important;
+    z-index: 35 !important;
   }
   body.custom-theme .tt-grid.transposed .tt-time-cell.sticky-col {
     color: var(--text-secondary) !important;
@@ -1988,7 +2006,8 @@ body.dark-theme .cc-SMK, .dark-theme .cc-SMK { background: rgba(234, 179, 8, 0.2
   }
   body.custom-theme .tt-grid-header.today,
   body.custom-theme .tt-grid.transposed .tt-time-cell.sticky-col.today {
-    background: color-mix(in srgb, var(--accent) 22%, var(--sticky-surface)) !important;
+    background-color: var(--bg) !important;
+    background-image: linear-gradient(color-mix(in srgb, var(--accent) 22%, var(--sticky-surface)), color-mix(in srgb, var(--accent) 22%, var(--sticky-surface))) !important;
     border-color: var(--accent) !important;
     color: var(--accent) !important;
   }
@@ -2003,7 +2022,8 @@ body.dark-theme .cc-SMK, .dark-theme .cc-SMK { background: rgba(234, 179, 8, 0.2
   }
   body.custom-theme .tt-grid-header.sunday,
   body.custom-theme .tt-grid.transposed .tt-time-cell.sticky-col.sunday {
-    background: color-mix(in srgb, #ef4444 16%, var(--sticky-surface)) !important;
+    background-color: var(--bg) !important;
+    background-image: linear-gradient(color-mix(in srgb, #ef4444 16%, var(--sticky-surface)), color-mix(in srgb, #ef4444 16%, var(--sticky-surface))) !important;
     border-color: color-mix(in srgb, #ef4444 45%, var(--border)) !important;
     color: #b91c1c !important;
   }
