@@ -1,7 +1,7 @@
 {
-  "last_synced_time": "05:00 AM",
-  "last_synced_full": "09-Dec-2026 05:00 AM IST",
-  "total_sessions": 242,
+  "last_synced_time": "12:21 PM",
+  "last_synced_full": "09-Dec-2026 12:21 PM IST",
+  "total_sessions": 282,
   "data": [
     {
       "sessionId": "dd29ef68-e33b-4d4d-ae21-240c5ab2011c",
@@ -3072,6 +3072,58 @@
       ]
     },
     {
+      "sessionId": "3ae16764-913d-4a87-b0e6-ecd7db56910f",
+      "classDate": "2026-12-14",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "af9cf954-b55f-49da-896c-077a52035dad",
+      "startTime": "12:10:00",
+      "endTime": "13:40:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
       "sessionId": "ab6d9914-e62d-4355-98c7-8d246ab79e6d",
       "classDate": "2026-12-14",
       "status": "scheduled",
@@ -3224,6 +3276,58 @@
           "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
           "sectionName": "BD25-6-EFG",
           "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "b4e2b366-c0b6-44d1-b349-7842fbd571a7",
+      "classDate": "2026-12-15",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "af9cf954-b55f-49da-896c-077a52035dad",
+      "startTime": "18:15:00",
+      "endTime": "19:45:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
         }
       ]
     },
@@ -3540,6 +3644,58 @@
       ]
     },
     {
+      "sessionId": "5d30747c-e511-4ffd-bd76-c08b8df35098",
+      "classDate": "2026-12-18",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "af9cf954-b55f-49da-896c-077a52035dad",
+      "startTime": "12:10:00",
+      "endTime": "13:40:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
       "sessionId": "8ce2cda5-b173-444a-ae30-afed22a7325d",
       "classDate": "2026-12-18",
       "status": "scheduled",
@@ -3592,6 +3748,162 @@
       ]
     },
     {
+      "sessionId": "6394dc08-a977-48e8-819f-0dec6d61aa6e",
+      "classDate": "2026-12-21",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "af9cf954-b55f-49da-896c-077a52035dad",
+      "startTime": "12:10:00",
+      "endTime": "13:40:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
+      "sessionId": "12e9cdc1-a3ac-4efd-ad8f-01c1c98c0626",
+      "classDate": "2026-12-22",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "af9cf954-b55f-49da-896c-077a52035dad",
+      "startTime": "14:45:00",
+      "endTime": "16:15:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
+      "sessionId": "89309f1d-c67f-4630-afb0-c6b727961731",
+      "classDate": "2026-12-24",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "af9cf954-b55f-49da-896c-077a52035dad",
+      "startTime": "12:10:00",
+      "endTime": "13:40:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
       "sessionId": "84565a6c-89f1-4e52-b10f-ba676e7d53d1",
       "classDate": "2026-12-28",
       "status": "scheduled",
@@ -3626,6 +3938,58 @@
         "firstName": "Giridhar",
         "middleName": null,
         "lastName": "Ramachandran"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
+      "sessionId": "4306b620-8841-4f57-849d-06a8ce7ada03",
+      "classDate": "2026-12-28",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "af9cf954-b55f-49da-896c-077a52035dad",
+      "startTime": "14:45:00",
+      "endTime": "16:15:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
       },
       "sectionKind": "elective",
       "section": {
@@ -3848,6 +4212,58 @@
           "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
           "sectionName": "BD25-6-EFG",
           "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "48e5a561-3f30-4af6-815e-3650afdda5e1",
+      "classDate": "2027-01-11",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "af9cf954-b55f-49da-896c-077a52035dad",
+      "startTime": "18:15:00",
+      "endTime": "19:45:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
         }
       ]
     },
@@ -4112,6 +4528,58 @@
       ]
     },
     {
+      "sessionId": "b3e2c1e1-30c9-4376-af12-de013f5bc6e7",
+      "classDate": "2027-01-13",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "af9cf954-b55f-49da-896c-077a52035dad",
+      "startTime": "18:15:00",
+      "endTime": "19:45:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
       "sessionId": "1729e2fe-b015-4f92-8fb8-0031bde1afa2",
       "classDate": "2027-01-13",
       "status": "scheduled",
@@ -4146,6 +4614,58 @@
         "firstName": "Santoshkumar",
         "middleName": "Prakash",
         "lastName": "Sangem"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
+      "sessionId": "10d62b56-eb02-4ace-8f24-4b3e317eeac3",
+      "classDate": "2027-01-15",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "af9cf954-b55f-49da-896c-077a52035dad",
+      "startTime": "12:10:00",
+      "endTime": "13:40:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
       },
       "sectionKind": "elective",
       "section": {
@@ -4250,6 +4770,58 @@
         "firstName": "Giridhar",
         "middleName": null,
         "lastName": "Ramachandran"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
+      "sessionId": "d0b95431-4be9-48a9-b044-ff85ac5d944c",
+      "classDate": "2027-01-18",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "af9cf954-b55f-49da-896c-077a52035dad",
+      "startTime": "18:15:00",
+      "endTime": "19:45:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
       },
       "sectionKind": "elective",
       "section": {
@@ -4424,6 +4996,58 @@
       ]
     },
     {
+      "sessionId": "a650b964-f551-4fb3-a421-1a9a48d0ecbe",
+      "classDate": "2027-01-20",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "af9cf954-b55f-49da-896c-077a52035dad",
+      "startTime": "10:20:00",
+      "endTime": "11:50:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
       "sessionId": "0ee6f31b-aa4e-4c45-b0a6-1391827761be",
       "classDate": "2027-01-20",
       "status": "scheduled",
@@ -4510,6 +5134,58 @@
         "firstName": "Arif",
         "middleName": null,
         "lastName": "Ahmed"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
+      "sessionId": "82361dc4-e15a-4ed4-bdd0-5daac0f2f463",
+      "classDate": "2027-01-21",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "af9cf954-b55f-49da-896c-077a52035dad",
+      "startTime": "12:10:00",
+      "endTime": "13:40:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
       },
       "sectionKind": "elective",
       "section": {
@@ -4996,6 +5672,110 @@
       ]
     },
     {
+      "sessionId": "8da3fff5-7514-4a79-96f7-af5508c936d4",
+      "classDate": "2027-01-29",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "af9cf954-b55f-49da-896c-077a52035dad",
+      "startTime": "14:45:00",
+      "endTime": "16:15:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
+      "sessionId": "b2144fc8-2908-4a8c-aeb6-6392a0a86765",
+      "classDate": "2027-01-30",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "af9cf954-b55f-49da-896c-077a52035dad",
+      "startTime": "14:45:00",
+      "endTime": "16:15:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
       "sessionId": "d3092669-f22a-42f1-bb57-80a56a5afaeb",
       "classDate": "2027-02-01",
       "status": "scheduled",
@@ -5048,6 +5828,58 @@
       ]
     },
     {
+      "sessionId": "2ab871af-b848-4ec5-8e2c-c3591f3a2fba",
+      "classDate": "2027-02-01",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "af9cf954-b55f-49da-896c-077a52035dad",
+      "startTime": "12:10:00",
+      "endTime": "13:40:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
       "sessionId": "e05a1103-4758-44bf-9a9a-376c9685c883",
       "classDate": "2027-02-01",
       "status": "scheduled",
@@ -5082,6 +5914,58 @@
         "firstName": "Santoshkumar",
         "middleName": "Prakash",
         "lastName": "Sangem"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
+      "sessionId": "81b8eee5-41a6-4b14-af0e-7420fd81b8d1",
+      "classDate": "2027-02-03",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "af9cf954-b55f-49da-896c-077a52035dad",
+      "startTime": "12:10:00",
+      "endTime": "13:40:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
       },
       "sectionKind": "elective",
       "section": {
@@ -5204,6 +6088,58 @@
       ]
     },
     {
+      "sessionId": "40132403-b2ab-43a4-beb7-237bfe886600",
+      "classDate": "2027-02-05",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "af9cf954-b55f-49da-896c-077a52035dad",
+      "startTime": "10:20:00",
+      "endTime": "11:50:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
       "sessionId": "c6accbe7-f25d-4649-9a0a-a2c27773e89c",
       "classDate": "2027-02-05",
       "status": "scheduled",
@@ -5308,6 +6244,58 @@
       ]
     },
     {
+      "sessionId": "e4cc0d7e-a2c7-4739-b54c-654afcfb0087",
+      "classDate": "2027-02-08",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "af9cf954-b55f-49da-896c-077a52035dad",
+      "startTime": "10:20:00",
+      "endTime": "11:50:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
       "sessionId": "4f1b6e27-8177-4e6b-a210-851bce7d4a3c",
       "classDate": "2027-02-10",
       "status": "scheduled",
@@ -5356,6 +6344,58 @@
           "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
           "sectionName": "BD25-6-EFG",
           "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "9d8c5c8a-3509-4adb-9988-2b6407ce76f0",
+      "classDate": "2027-02-10",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "af9cf954-b55f-49da-896c-077a52035dad",
+      "startTime": "14:45:00",
+      "endTime": "16:15:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+        "sectionName": "BD25-6-F",
+        "sectionCode": "BD25-6-F"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
+          "sectionName": "BD25-6-F",
+          "sectionCode": "BD25-6-F"
         }
       ]
     },
@@ -8220,6 +9260,58 @@
       ]
     },
     {
+      "sessionId": "86533071-61b2-45d0-a0a4-f7ada40ac610",
+      "classDate": "2026-12-14",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "31365550-a68c-4e12-b15d-fc7b62667a7d",
+      "startTime": "14:45:00",
+      "endTime": "16:15:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
       "sessionId": "3c61bfca-d7bd-414a-b7a4-b5e2402c7e87",
       "classDate": "2026-12-14",
       "status": "scheduled",
@@ -8324,6 +9416,58 @@
       ]
     },
     {
+      "sessionId": "1feabd76-ad64-4b71-86a2-88552142dba0",
+      "classDate": "2026-12-15",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "31365550-a68c-4e12-b15d-fc7b62667a7d",
+      "startTime": "20:00:00",
+      "endTime": "21:30:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
       "sessionId": "a77d434a-509b-4627-ae6d-a4594c7a0f59",
       "classDate": "2026-12-16",
       "status": "scheduled",
@@ -8424,6 +9568,162 @@
           "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
           "sectionName": "BD25-6-EFG",
           "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "75581538-05f1-4fee-a508-daa96facfeb3",
+      "classDate": "2026-12-18",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "31365550-a68c-4e12-b15d-fc7b62667a7d",
+      "startTime": "14:45:00",
+      "endTime": "16:15:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "f700d4b9-3a06-4dc9-a951-75de9f9ad81c",
+      "classDate": "2026-12-21",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "31365550-a68c-4e12-b15d-fc7b62667a7d",
+      "startTime": "14:45:00",
+      "endTime": "16:15:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "73c335d0-e1b6-4c0a-8ed4-de14dcf9cdd4",
+      "classDate": "2026-12-22",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "31365550-a68c-4e12-b15d-fc7b62667a7d",
+      "startTime": "16:30:00",
+      "endTime": "18:00:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
         }
       ]
     },
@@ -8636,6 +9936,578 @@
       ]
     },
     {
+      "sessionId": "e734aa32-91ba-4cab-b63c-a129f2e3672e",
+      "classDate": "2026-12-24",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "31365550-a68c-4e12-b15d-fc7b62667a7d",
+      "startTime": "16:30:00",
+      "endTime": "18:00:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "a4db3ae6-c97e-4755-beff-31f5d937303e",
+      "classDate": "2026-12-28",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "31365550-a68c-4e12-b15d-fc7b62667a7d",
+      "startTime": "12:10:00",
+      "endTime": "13:40:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "b33a48e7-9608-4da5-851e-9ff8ae3779e7",
+      "classDate": "2027-01-11",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "31365550-a68c-4e12-b15d-fc7b62667a7d",
+      "startTime": "20:00:00",
+      "endTime": "21:30:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "6cd6aaeb-978f-447e-95e6-60a005afb5f2",
+      "classDate": "2027-01-13",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "31365550-a68c-4e12-b15d-fc7b62667a7d",
+      "startTime": "16:30:00",
+      "endTime": "18:00:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "a7695d2b-d714-4174-b76a-b102b2f56c43",
+      "classDate": "2027-01-15",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "31365550-a68c-4e12-b15d-fc7b62667a7d",
+      "startTime": "14:45:00",
+      "endTime": "16:15:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "5380780a-e42a-475a-820c-175f14d21620",
+      "classDate": "2027-01-18",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "31365550-a68c-4e12-b15d-fc7b62667a7d",
+      "startTime": "20:00:00",
+      "endTime": "21:30:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "f890e51e-9d6e-446e-b976-d391c89df909",
+      "classDate": "2027-01-20",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "31365550-a68c-4e12-b15d-fc7b62667a7d",
+      "startTime": "12:10:00",
+      "endTime": "13:40:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "137c3515-f77b-402f-b9ce-c146fb9008c2",
+      "classDate": "2027-01-21",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "31365550-a68c-4e12-b15d-fc7b62667a7d",
+      "startTime": "14:45:00",
+      "endTime": "16:15:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "aebbc41d-0e66-4951-b3c2-36d4a9a03bb4",
+      "classDate": "2027-01-29",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "31365550-a68c-4e12-b15d-fc7b62667a7d",
+      "startTime": "16:30:00",
+      "endTime": "18:00:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "373b6cba-cd56-4584-a5be-1107c636054b",
+      "classDate": "2027-01-30",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "31365550-a68c-4e12-b15d-fc7b62667a7d",
+      "startTime": "16:30:00",
+      "endTime": "18:00:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "3219211f-4c96-4c69-944c-f7067e6b274e",
+      "classDate": "2027-02-01",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "31365550-a68c-4e12-b15d-fc7b62667a7d",
+      "startTime": "14:45:00",
+      "endTime": "16:15:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
       "sessionId": "a73f021b-a884-49bb-a9bc-49ca0083c78e",
       "classDate": "2027-02-02",
       "status": "scheduled",
@@ -8740,6 +10612,58 @@
       ]
     },
     {
+      "sessionId": "e4c2628c-0059-46f1-85b9-e32952f8ff97",
+      "classDate": "2027-02-03",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "31365550-a68c-4e12-b15d-fc7b62667a7d",
+      "startTime": "10:20:00",
+      "endTime": "11:50:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
       "sessionId": "986da270-f4f2-4ee5-b778-ff02f43bf120",
       "classDate": "2027-02-04",
       "status": "scheduled",
@@ -8788,6 +10712,58 @@
           "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
           "sectionName": "BD25-6-EFG",
           "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "893e2afa-d822-4caf-b6a4-4f19d710b18e",
+      "classDate": "2027-02-05",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "31365550-a68c-4e12-b15d-fc7b62667a7d",
+      "startTime": "12:10:00",
+      "endTime": "13:40:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
         }
       ]
     },
@@ -8844,6 +10820,58 @@
       ]
     },
     {
+      "sessionId": "d5857b4f-2473-4731-a1cf-e449e24ad2bc",
+      "classDate": "2027-02-08",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "31365550-a68c-4e12-b15d-fc7b62667a7d",
+      "startTime": "12:10:00",
+      "endTime": "13:40:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
       "sessionId": "02ce6942-c25c-4d54-9146-c0a36e4c99a3",
       "classDate": "2027-02-09",
       "status": "scheduled",
@@ -8892,6 +10920,58 @@
           "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
           "sectionName": "BD25-6-EFG",
           "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "c087582c-6d57-48f5-a372-67f1a5b8256f",
+      "classDate": "2027-02-10",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "31365550-a68c-4e12-b15d-fc7b62667a7d",
+      "startTime": "16:30:00",
+      "endTime": "18:00:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "7ae408dc-3e17-466d-bfd2-1e9b773e5df3",
+        "courseName": "Entrepreneurship and New Ventures",
+        "courseCode": "ENV"
+      },
+      "courseOfferId": "f1dc24af-ed69-472d-9b2f-dbf32452e766",
+      "courseOfferCode": "ENVBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "a7128bb4-ff80-4179-8827-02e6fa9a44d4",
+        "prefix": "Dr.",
+        "userId": "46f64c29-d257-43f4-b57a-89a8ef51658a",
+        "firstName": "Dibyendu",
+        "middleName": null,
+        "lastName": "Sharma"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+        "sectionName": "BD25-6-E",
+        "sectionCode": "BD25-6-E"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
+          "sectionName": "BD25-6-E",
+          "sectionCode": "BD25-6-E"
         }
       ]
     },
@@ -10976,58 +13056,6 @@
       ]
     },
     {
-      "sessionId": "f74fc0e2-aa17-483f-9e79-f5db0b59c6f4",
-      "classDate": "2027-01-12",
-      "status": "scheduled",
-      "isCancelled": false,
-      "cancelReason": null,
-      "isRescheduled": false,
-      "originalDate": null,
-      "originalStartTime": null,
-      "originalEndTime": null,
-      "remarks": null,
-      "courseOfferFacultySectionId": "01666678-225b-4975-af02-31e18bebc729",
-      "startTime": "08:30:00",
-      "endTime": "10:00:00",
-      "venue": {
-        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
-        "name": "MCR 07",
-        "code": "MCR-07",
-        "building": "Academic Building"
-      },
-      "course": {
-        "id": "ea52c31a-82c7-4a52-b0c5-6eaf84b3383d",
-        "courseName": "Production Planning and Control",
-        "courseCode": "PPC"
-      },
-      "courseOfferId": "d5a5ae99-bbb8-4c8a-9a6c-e97048dd075f",
-      "courseOfferCode": "PPCBD25-6",
-      "courseOfferType": "Elective",
-      "faculty": {
-        "id": "2a7bb29c-ac5c-4478-81ef-1adcad4510d7",
-        "prefix": "Prof",
-        "userId": "a12a4eb0-f1d7-4e03-9e54-c5b78abc429d",
-        "firstName": "Rajiv",
-        "middleName": null,
-        "lastName": "Misra"
-      },
-      "sectionKind": "elective",
-      "section": {
-        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
-        "sectionName": "BD25-6-EFG",
-        "sectionCode": "BD25-6-EFG"
-      },
-      "batch": null,
-      "program": null,
-      "attendingSections": [
-        {
-          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
-          "sectionName": "BD25-6-EFG",
-          "sectionCode": "BD25-6-EFG"
-        }
-      ]
-    },
-    {
       "sessionId": "285ff16c-9e61-410f-9e49-a9a9f5a9cfbb",
       "classDate": "2027-01-12",
       "status": "scheduled",
@@ -11218,58 +13246,6 @@
         "firstName": "Vaibhav",
         "middleName": null,
         "lastName": "Lalwani"
-      },
-      "sectionKind": "elective",
-      "section": {
-        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
-        "sectionName": "BD25-6-EFG",
-        "sectionCode": "BD25-6-EFG"
-      },
-      "batch": null,
-      "program": null,
-      "attendingSections": [
-        {
-          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
-          "sectionName": "BD25-6-EFG",
-          "sectionCode": "BD25-6-EFG"
-        }
-      ]
-    },
-    {
-      "sessionId": "d98078d5-4027-4cf6-a63b-8c93e595016c",
-      "classDate": "2027-01-15",
-      "status": "scheduled",
-      "isCancelled": false,
-      "cancelReason": null,
-      "isRescheduled": false,
-      "originalDate": null,
-      "originalStartTime": null,
-      "originalEndTime": null,
-      "remarks": null,
-      "courseOfferFacultySectionId": "01666678-225b-4975-af02-31e18bebc729",
-      "startTime": "08:30:00",
-      "endTime": "10:00:00",
-      "venue": {
-        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
-        "name": "MCR 07",
-        "code": "MCR-07",
-        "building": "Academic Building"
-      },
-      "course": {
-        "id": "ea52c31a-82c7-4a52-b0c5-6eaf84b3383d",
-        "courseName": "Production Planning and Control",
-        "courseCode": "PPC"
-      },
-      "courseOfferId": "d5a5ae99-bbb8-4c8a-9a6c-e97048dd075f",
-      "courseOfferCode": "PPCBD25-6",
-      "courseOfferType": "Elective",
-      "faculty": {
-        "id": "2a7bb29c-ac5c-4478-81ef-1adcad4510d7",
-        "prefix": "Prof",
-        "userId": "a12a4eb0-f1d7-4e03-9e54-c5b78abc429d",
-        "firstName": "Rajiv",
-        "middleName": null,
-        "lastName": "Misra"
       },
       "sectionKind": "elective",
       "section": {
@@ -11686,6 +13662,110 @@
         "firstName": "Prantik",
         "middleName": null,
         "lastName": "Ray"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "dc3b4b0c-d7b5-41bc-99d4-eb039f27c76a",
+      "classDate": "2027-02-04",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "01666678-225b-4975-af02-31e18bebc729",
+      "startTime": "08:30:00",
+      "endTime": "10:00:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "ea52c31a-82c7-4a52-b0c5-6eaf84b3383d",
+        "courseName": "Production Planning and Control",
+        "courseCode": "PPC"
+      },
+      "courseOfferId": "d5a5ae99-bbb8-4c8a-9a6c-e97048dd075f",
+      "courseOfferCode": "PPCBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "2a7bb29c-ac5c-4478-81ef-1adcad4510d7",
+        "prefix": "Prof",
+        "userId": "a12a4eb0-f1d7-4e03-9e54-c5b78abc429d",
+        "firstName": "Rajiv",
+        "middleName": null,
+        "lastName": "Misra"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "cad8eca9-ce65-457c-840c-fff1c3b24254",
+      "classDate": "2027-02-04",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "01666678-225b-4975-af02-31e18bebc729",
+      "startTime": "10:20:00",
+      "endTime": "11:50:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "ea52c31a-82c7-4a52-b0c5-6eaf84b3383d",
+        "courseName": "Production Planning and Control",
+        "courseCode": "PPC"
+      },
+      "courseOfferId": "d5a5ae99-bbb8-4c8a-9a6c-e97048dd075f",
+      "courseOfferCode": "PPCBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "2a7bb29c-ac5c-4478-81ef-1adcad4510d7",
+        "prefix": "Prof",
+        "userId": "a12a4eb0-f1d7-4e03-9e54-c5b78abc429d",
+        "firstName": "Rajiv",
+        "middleName": null,
+        "lastName": "Misra"
       },
       "sectionKind": "elective",
       "section": {
