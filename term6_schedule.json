@@ -1,7 +1,7 @@
 {
-  "last_synced_time": "01:06 AM",
-  "last_synced_full": "11-Dec-2026 01:06 AM IST",
-  "total_sessions": 282,
+  "last_synced_time": "09:51 PM",
+  "last_synced_full": "11-Dec-2026 09:51 PM IST",
+  "total_sessions": 301,
   "data": [
     {
       "sessionId": "dd29ef68-e33b-4d4d-ae21-240c5ab2011c",
@@ -212,6 +212,58 @@
       ]
     },
     {
+      "sessionId": "190bf59d-8517-460e-aadf-c261b0c7011c",
+      "classDate": "2026-12-22",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "369f2856-995c-4a9e-8d53-badaad20c6f3",
+      "startTime": "12:10:00",
+      "endTime": "13:40:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "947710ed-856d-4df5-8c99-17b1b1d94c4a",
+        "courseName": "Managing Industry 4.0 Ecosystem",
+        "courseCode": "MI4E"
+      },
+      "courseOfferId": "ccf8a9d2-5c55-45df-86d6-0504200123cc",
+      "courseOfferCode": "MI4EBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "ba3fccb0-7fea-45ba-95f6-8ce4239a2587",
+        "prefix": "Dr",
+        "userId": "3e560c6c-c7c8-4b38-9560-9af1e37d2627",
+        "firstName": "Dipankar",
+        "middleName": null,
+        "lastName": "Bose"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
       "sessionId": "7a6080f8-64f3-45cc-96a7-0d923ce81e58",
       "classDate": "2026-12-22",
       "status": "scheduled",
@@ -316,6 +368,58 @@
       ]
     },
     {
+      "sessionId": "12084c12-6fde-4a26-86cd-4ec36882f63d",
+      "classDate": "2026-12-23",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "369f2856-995c-4a9e-8d53-badaad20c6f3",
+      "startTime": "12:10:00",
+      "endTime": "13:40:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "947710ed-856d-4df5-8c99-17b1b1d94c4a",
+        "courseName": "Managing Industry 4.0 Ecosystem",
+        "courseCode": "MI4E"
+      },
+      "courseOfferId": "ccf8a9d2-5c55-45df-86d6-0504200123cc",
+      "courseOfferCode": "MI4EBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "ba3fccb0-7fea-45ba-95f6-8ce4239a2587",
+        "prefix": "Dr",
+        "userId": "3e560c6c-c7c8-4b38-9560-9af1e37d2627",
+        "firstName": "Dipankar",
+        "middleName": null,
+        "lastName": "Bose"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
       "sessionId": "e0aa8fbd-ce46-43fe-8780-f6cabd7946f6",
       "classDate": "2026-12-28",
       "status": "scheduled",
@@ -364,6 +468,58 @@
           "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
           "sectionName": "BD25-6-E",
           "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "8374334f-9349-4d39-8b68-36accace9aa0",
+      "classDate": "2026-12-28",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "369f2856-995c-4a9e-8d53-badaad20c6f3",
+      "startTime": "16:30:00",
+      "endTime": "18:00:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "947710ed-856d-4df5-8c99-17b1b1d94c4a",
+        "courseName": "Managing Industry 4.0 Ecosystem",
+        "courseCode": "MI4E"
+      },
+      "courseOfferId": "ccf8a9d2-5c55-45df-86d6-0504200123cc",
+      "courseOfferCode": "MI4EBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "ba3fccb0-7fea-45ba-95f6-8ce4239a2587",
+        "prefix": "Dr",
+        "userId": "3e560c6c-c7c8-4b38-9560-9af1e37d2627",
+        "firstName": "Dipankar",
+        "middleName": null,
+        "lastName": "Bose"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
         }
       ]
     },
@@ -524,6 +680,58 @@
       ]
     },
     {
+      "sessionId": "6dc7767d-dc03-4d4c-9dab-47bf5ac7116a",
+      "classDate": "2026-12-29",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "369f2856-995c-4a9e-8d53-badaad20c6f3",
+      "startTime": "18:15:00",
+      "endTime": "19:45:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "947710ed-856d-4df5-8c99-17b1b1d94c4a",
+        "courseName": "Managing Industry 4.0 Ecosystem",
+        "courseCode": "MI4E"
+      },
+      "courseOfferId": "ccf8a9d2-5c55-45df-86d6-0504200123cc",
+      "courseOfferCode": "MI4EBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "ba3fccb0-7fea-45ba-95f6-8ce4239a2587",
+        "prefix": "Dr",
+        "userId": "3e560c6c-c7c8-4b38-9560-9af1e37d2627",
+        "firstName": "Dipankar",
+        "middleName": null,
+        "lastName": "Bose"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
       "sessionId": "d53bb5e7-6fa8-4dc7-af2c-cc7295981c22",
       "classDate": "2026-12-30",
       "status": "scheduled",
@@ -624,6 +832,58 @@
           "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
           "sectionName": "BD25-6-E",
           "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "237c47a7-5f88-4e31-a985-204097b16de6",
+      "classDate": "2026-12-30",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "369f2856-995c-4a9e-8d53-badaad20c6f3",
+      "startTime": "18:15:00",
+      "endTime": "19:45:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "947710ed-856d-4df5-8c99-17b1b1d94c4a",
+        "courseName": "Managing Industry 4.0 Ecosystem",
+        "courseCode": "MI4E"
+      },
+      "courseOfferId": "ccf8a9d2-5c55-45df-86d6-0504200123cc",
+      "courseOfferCode": "MI4EBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "ba3fccb0-7fea-45ba-95f6-8ce4239a2587",
+        "prefix": "Dr",
+        "userId": "3e560c6c-c7c8-4b38-9560-9af1e37d2627",
+        "firstName": "Dipankar",
+        "middleName": null,
+        "lastName": "Bose"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
         }
       ]
     },
@@ -784,6 +1044,58 @@
       ]
     },
     {
+      "sessionId": "89806e2a-d056-4fc1-99ee-48d1c9e18daa",
+      "classDate": "2027-01-14",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "369f2856-995c-4a9e-8d53-badaad20c6f3",
+      "startTime": "16:30:00",
+      "endTime": "18:00:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "947710ed-856d-4df5-8c99-17b1b1d94c4a",
+        "courseName": "Managing Industry 4.0 Ecosystem",
+        "courseCode": "MI4E"
+      },
+      "courseOfferId": "ccf8a9d2-5c55-45df-86d6-0504200123cc",
+      "courseOfferCode": "MI4EBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "ba3fccb0-7fea-45ba-95f6-8ce4239a2587",
+        "prefix": "Dr",
+        "userId": "3e560c6c-c7c8-4b38-9560-9af1e37d2627",
+        "firstName": "Dipankar",
+        "middleName": null,
+        "lastName": "Bose"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
       "sessionId": "3cc08560-70b6-45b1-8eb6-b2e165cf5459",
       "classDate": "2027-01-15",
       "status": "scheduled",
@@ -940,6 +1252,58 @@
       ]
     },
     {
+      "sessionId": "a7f373be-4f55-47df-a534-4689eda0bf0e",
+      "classDate": "2027-01-16",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "78c6b9f9-8ae2-49cc-8b59-d4ecf25c58f5",
+      "startTime": "16:30:00",
+      "endTime": "18:00:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "947710ed-856d-4df5-8c99-17b1b1d94c4a",
+        "courseName": "Managing Industry 4.0 Ecosystem",
+        "courseCode": "MI4E"
+      },
+      "courseOfferId": "ccf8a9d2-5c55-45df-86d6-0504200123cc",
+      "courseOfferCode": "MI4EBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "6c1e2651-f978-4f55-a9f7-9be5892c4122",
+        "prefix": "Prof",
+        "userId": "92ee697e-c48b-49ce-8e6c-e8250fde566b",
+        "firstName": "Atanu",
+        "middleName": null,
+        "lastName": "Ghosh"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
       "sessionId": "7954e471-0f87-4300-93d2-96aa8980a506",
       "classDate": "2027-01-18",
       "status": "scheduled",
@@ -1040,6 +1404,58 @@
           "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
           "sectionName": "BD25-6-E",
           "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "210a3292-3bac-4782-8279-78f1bcf3dc13",
+      "classDate": "2027-01-18",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "78c6b9f9-8ae2-49cc-8b59-d4ecf25c58f5",
+      "startTime": "16:30:00",
+      "endTime": "18:00:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "947710ed-856d-4df5-8c99-17b1b1d94c4a",
+        "courseName": "Managing Industry 4.0 Ecosystem",
+        "courseCode": "MI4E"
+      },
+      "courseOfferId": "ccf8a9d2-5c55-45df-86d6-0504200123cc",
+      "courseOfferCode": "MI4EBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "6c1e2651-f978-4f55-a9f7-9be5892c4122",
+        "prefix": "Prof",
+        "userId": "92ee697e-c48b-49ce-8e6c-e8250fde566b",
+        "firstName": "Atanu",
+        "middleName": null,
+        "lastName": "Ghosh"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
         }
       ]
     },
@@ -1196,6 +1612,58 @@
           "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
           "sectionName": "BD25-6-E",
           "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "5d93f34f-6053-47d8-9c1b-39f40e1dad05",
+      "classDate": "2027-01-19",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "78c6b9f9-8ae2-49cc-8b59-d4ecf25c58f5",
+      "startTime": "16:30:00",
+      "endTime": "18:00:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "947710ed-856d-4df5-8c99-17b1b1d94c4a",
+        "courseName": "Managing Industry 4.0 Ecosystem",
+        "courseCode": "MI4E"
+      },
+      "courseOfferId": "ccf8a9d2-5c55-45df-86d6-0504200123cc",
+      "courseOfferCode": "MI4EBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "6c1e2651-f978-4f55-a9f7-9be5892c4122",
+        "prefix": "Prof",
+        "userId": "92ee697e-c48b-49ce-8e6c-e8250fde566b",
+        "firstName": "Atanu",
+        "middleName": null,
+        "lastName": "Ghosh"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
         }
       ]
     },
@@ -1616,6 +2084,214 @@
       ]
     },
     {
+      "sessionId": "50653930-c5cf-41ca-a2a7-a7e88fb1b820",
+      "classDate": "2027-01-27",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "930e054a-99e4-4e2f-9267-6ea230665141",
+      "startTime": "16:30:00",
+      "endTime": "18:00:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "947710ed-856d-4df5-8c99-17b1b1d94c4a",
+        "courseName": "Managing Industry 4.0 Ecosystem",
+        "courseCode": "MI4E"
+      },
+      "courseOfferId": "ccf8a9d2-5c55-45df-86d6-0504200123cc",
+      "courseOfferCode": "MI4EBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "14d1288d-2e3d-4e62-9022-7f9518889b0e",
+        "prefix": "Dr",
+        "userId": "f459da38-ba63-45cf-b1e7-c2c0d87970b8",
+        "firstName": "Kushal",
+        "middleName": null,
+        "lastName": "Saha"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "070a79ae-6996-4dea-a567-d9ed3c0c772c",
+      "classDate": "2027-01-27",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "930e054a-99e4-4e2f-9267-6ea230665141",
+      "startTime": "18:15:00",
+      "endTime": "19:45:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "947710ed-856d-4df5-8c99-17b1b1d94c4a",
+        "courseName": "Managing Industry 4.0 Ecosystem",
+        "courseCode": "MI4E"
+      },
+      "courseOfferId": "ccf8a9d2-5c55-45df-86d6-0504200123cc",
+      "courseOfferCode": "MI4EBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "14d1288d-2e3d-4e62-9022-7f9518889b0e",
+        "prefix": "Dr",
+        "userId": "f459da38-ba63-45cf-b1e7-c2c0d87970b8",
+        "firstName": "Kushal",
+        "middleName": null,
+        "lastName": "Saha"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "7ad757e7-159c-42fb-b318-716406ceb059",
+      "classDate": "2027-01-28",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "930e054a-99e4-4e2f-9267-6ea230665141",
+      "startTime": "14:45:00",
+      "endTime": "16:15:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "947710ed-856d-4df5-8c99-17b1b1d94c4a",
+        "courseName": "Managing Industry 4.0 Ecosystem",
+        "courseCode": "MI4E"
+      },
+      "courseOfferId": "ccf8a9d2-5c55-45df-86d6-0504200123cc",
+      "courseOfferCode": "MI4EBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "14d1288d-2e3d-4e62-9022-7f9518889b0e",
+        "prefix": "Dr",
+        "userId": "f459da38-ba63-45cf-b1e7-c2c0d87970b8",
+        "firstName": "Kushal",
+        "middleName": null,
+        "lastName": "Saha"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "8b42e0b8-86ee-41dd-98c3-1bd1a13a9c42",
+      "classDate": "2027-01-28",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "930e054a-99e4-4e2f-9267-6ea230665141",
+      "startTime": "16:30:00",
+      "endTime": "18:00:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "947710ed-856d-4df5-8c99-17b1b1d94c4a",
+        "courseName": "Managing Industry 4.0 Ecosystem",
+        "courseCode": "MI4E"
+      },
+      "courseOfferId": "ccf8a9d2-5c55-45df-86d6-0504200123cc",
+      "courseOfferCode": "MI4EBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "14d1288d-2e3d-4e62-9022-7f9518889b0e",
+        "prefix": "Dr",
+        "userId": "f459da38-ba63-45cf-b1e7-c2c0d87970b8",
+        "firstName": "Kushal",
+        "middleName": null,
+        "lastName": "Saha"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
       "sessionId": "b4be58d3-d47a-4554-a347-60bb23d10c48",
       "classDate": "2027-01-29",
       "status": "scheduled",
@@ -1820,6 +2496,58 @@
           "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
           "sectionName": "BD25-6-E",
           "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "3506ace9-b5f2-44cf-9183-7b98d75c89c6",
+      "classDate": "2027-02-01",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "78c6b9f9-8ae2-49cc-8b59-d4ecf25c58f5",
+      "startTime": "16:30:00",
+      "endTime": "18:00:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "947710ed-856d-4df5-8c99-17b1b1d94c4a",
+        "courseName": "Managing Industry 4.0 Ecosystem",
+        "courseCode": "MI4E"
+      },
+      "courseOfferId": "ccf8a9d2-5c55-45df-86d6-0504200123cc",
+      "courseOfferCode": "MI4EBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "6c1e2651-f978-4f55-a9f7-9be5892c4122",
+        "prefix": "Prof",
+        "userId": "92ee697e-c48b-49ce-8e6c-e8250fde566b",
+        "firstName": "Atanu",
+        "middleName": null,
+        "lastName": "Ghosh"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
         }
       ]
     },
@@ -2032,6 +2760,58 @@
       ]
     },
     {
+      "sessionId": "7e24013c-785d-4c34-b87c-fe6699489e54",
+      "classDate": "2027-02-03",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "78c6b9f9-8ae2-49cc-8b59-d4ecf25c58f5",
+      "startTime": "16:30:00",
+      "endTime": "18:00:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "947710ed-856d-4df5-8c99-17b1b1d94c4a",
+        "courseName": "Managing Industry 4.0 Ecosystem",
+        "courseCode": "MI4E"
+      },
+      "courseOfferId": "ccf8a9d2-5c55-45df-86d6-0504200123cc",
+      "courseOfferCode": "MI4EBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "6c1e2651-f978-4f55-a9f7-9be5892c4122",
+        "prefix": "Prof",
+        "userId": "92ee697e-c48b-49ce-8e6c-e8250fde566b",
+        "firstName": "Atanu",
+        "middleName": null,
+        "lastName": "Ghosh"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
       "sessionId": "4d4e3337-6879-40ee-9edf-524f0a407968",
       "classDate": "2027-02-04",
       "status": "scheduled",
@@ -2236,6 +3016,110 @@
           "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
           "sectionName": "BD25-6-E",
           "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "6ba8849c-9127-4469-a494-ba7bf1d9c39a",
+      "classDate": "2027-02-08",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "c3e61dfd-ab7e-4728-891e-1af1229ebbb9",
+      "startTime": "14:45:00",
+      "endTime": "16:15:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "947710ed-856d-4df5-8c99-17b1b1d94c4a",
+        "courseName": "Managing Industry 4.0 Ecosystem",
+        "courseCode": "MI4E"
+      },
+      "courseOfferId": "ccf8a9d2-5c55-45df-86d6-0504200123cc",
+      "courseOfferCode": "MI4EBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "038b9cf8-d1b3-4c35-896f-cd9b5d9ac709",
+        "prefix": "Prof.",
+        "userId": "cba685b7-ee22-465c-8f89-03ab68d270a6",
+        "firstName": "Abhishek",
+        "middleName": null,
+        "lastName": "Chakraborty"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "2a2dacd1-d421-4b6f-97d5-4452f9eb1e17",
+      "classDate": "2027-02-08",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "c3e61dfd-ab7e-4728-891e-1af1229ebbb9",
+      "startTime": "16:30:00",
+      "endTime": "18:00:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "947710ed-856d-4df5-8c99-17b1b1d94c4a",
+        "courseName": "Managing Industry 4.0 Ecosystem",
+        "courseCode": "MI4E"
+      },
+      "courseOfferId": "ccf8a9d2-5c55-45df-86d6-0504200123cc",
+      "courseOfferCode": "MI4EBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "038b9cf8-d1b3-4c35-896f-cd9b5d9ac709",
+        "prefix": "Prof.",
+        "userId": "cba685b7-ee22-465c-8f89-03ab68d270a6",
+        "firstName": "Abhishek",
+        "middleName": null,
+        "lastName": "Chakraborty"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
         }
       ]
     },
@@ -2656,6 +3540,58 @@
       ]
     },
     {
+      "sessionId": "1a442e9a-e674-4fc4-84ef-823176f689f0",
+      "classDate": "2027-02-16",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "369f2856-995c-4a9e-8d53-badaad20c6f3",
+      "startTime": "16:30:00",
+      "endTime": "18:00:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "947710ed-856d-4df5-8c99-17b1b1d94c4a",
+        "courseName": "Managing Industry 4.0 Ecosystem",
+        "courseCode": "MI4E"
+      },
+      "courseOfferId": "ccf8a9d2-5c55-45df-86d6-0504200123cc",
+      "courseOfferCode": "MI4EBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "ba3fccb0-7fea-45ba-95f6-8ce4239a2587",
+        "prefix": "Dr",
+        "userId": "3e560c6c-c7c8-4b38-9560-9af1e37d2627",
+        "firstName": "Dipankar",
+        "middleName": null,
+        "lastName": "Bose"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
       "sessionId": "a9e4ab25-b689-4ad4-add9-61281fd26afe",
       "classDate": "2027-02-17",
       "status": "scheduled",
@@ -2812,6 +3748,58 @@
       ]
     },
     {
+      "sessionId": "a65c7a9f-e05c-4d94-90a2-9a2013a3ab0e",
+      "classDate": "2027-02-17",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "78c6b9f9-8ae2-49cc-8b59-d4ecf25c58f5",
+      "startTime": "16:30:00",
+      "endTime": "18:00:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "947710ed-856d-4df5-8c99-17b1b1d94c4a",
+        "courseName": "Managing Industry 4.0 Ecosystem",
+        "courseCode": "MI4E"
+      },
+      "courseOfferId": "ccf8a9d2-5c55-45df-86d6-0504200123cc",
+      "courseOfferCode": "MI4EBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "6c1e2651-f978-4f55-a9f7-9be5892c4122",
+        "prefix": "Prof",
+        "userId": "92ee697e-c48b-49ce-8e6c-e8250fde566b",
+        "firstName": "Atanu",
+        "middleName": null,
+        "lastName": "Ghosh"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
       "sessionId": "1b32dd42-d8ee-40e8-9e69-42ce3ef61484",
       "classDate": "2027-02-18",
       "status": "scheduled",
@@ -2860,6 +3848,58 @@
           "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
           "sectionName": "BD25-6-E",
           "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "6b51862d-dae6-489a-9ac7-912cfee35dc6",
+      "classDate": "2027-02-18",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "78c6b9f9-8ae2-49cc-8b59-d4ecf25c58f5",
+      "startTime": "12:10:00",
+      "endTime": "13:40:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "947710ed-856d-4df5-8c99-17b1b1d94c4a",
+        "courseName": "Managing Industry 4.0 Ecosystem",
+        "courseCode": "MI4E"
+      },
+      "courseOfferId": "ccf8a9d2-5c55-45df-86d6-0504200123cc",
+      "courseOfferCode": "MI4EBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "6c1e2651-f978-4f55-a9f7-9be5892c4122",
+        "prefix": "Prof",
+        "userId": "92ee697e-c48b-49ce-8e6c-e8250fde566b",
+        "firstName": "Atanu",
+        "middleName": null,
+        "lastName": "Ghosh"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
         }
       ]
     },
@@ -3644,6 +4684,110 @@
       ]
     },
     {
+      "sessionId": "389a4906-bf67-4c36-aee7-eb2adfb87f72",
+      "classDate": "2026-12-18",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "e4fcd00e-7584-4d66-8bf4-4ec61f4a3695",
+      "startTime": "08:30:00",
+      "endTime": "10:00:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "4f831f2b-cbff-4683-818d-e5c2d7f9b1ce",
+        "courseName": "International Financial Management",
+        "courseCode": "IFM"
+      },
+      "courseOfferId": "5be9d32c-30f0-445c-a321-e65ce061b8a7",
+      "courseOfferCode": "IFMBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "8b71de27-e1aa-4380-a8a8-f2ad7b47e375",
+        "prefix": "Dr.",
+        "userId": "ed5da99d-5799-4dc7-a3c0-a509cc30afdb",
+        "firstName": "Trilochan",
+        "middleName": null,
+        "lastName": "Tripathy"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "c1696ca6-e0e8-444f-ba5d-01f181b1cf4c",
+      "classDate": "2026-12-18",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "e4fcd00e-7584-4d66-8bf4-4ec61f4a3695",
+      "startTime": "10:20:00",
+      "endTime": "11:50:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "4f831f2b-cbff-4683-818d-e5c2d7f9b1ce",
+        "courseName": "International Financial Management",
+        "courseCode": "IFM"
+      },
+      "courseOfferId": "5be9d32c-30f0-445c-a321-e65ce061b8a7",
+      "courseOfferCode": "IFMBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "8b71de27-e1aa-4380-a8a8-f2ad7b47e375",
+        "prefix": "Dr.",
+        "userId": "ed5da99d-5799-4dc7-a3c0-a509cc30afdb",
+        "firstName": "Trilochan",
+        "middleName": null,
+        "lastName": "Tripathy"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
       "sessionId": "5d30747c-e511-4ffd-bd76-c08b8df35098",
       "classDate": "2026-12-18",
       "status": "scheduled",
@@ -3796,6 +4940,110 @@
           "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
           "sectionName": "BD25-6-F",
           "sectionCode": "BD25-6-F"
+        }
+      ]
+    },
+    {
+      "sessionId": "980af31b-9353-405f-83be-2adf7539b0bf",
+      "classDate": "2026-12-21",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "e4fcd00e-7584-4d66-8bf4-4ec61f4a3695",
+      "startTime": "16:30:00",
+      "endTime": "18:00:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "4f831f2b-cbff-4683-818d-e5c2d7f9b1ce",
+        "courseName": "International Financial Management",
+        "courseCode": "IFM"
+      },
+      "courseOfferId": "5be9d32c-30f0-445c-a321-e65ce061b8a7",
+      "courseOfferCode": "IFMBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "8b71de27-e1aa-4380-a8a8-f2ad7b47e375",
+        "prefix": "Dr.",
+        "userId": "ed5da99d-5799-4dc7-a3c0-a509cc30afdb",
+        "firstName": "Trilochan",
+        "middleName": null,
+        "lastName": "Tripathy"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "3b167738-fbc9-4d5f-ab54-90554c1fc852",
+      "classDate": "2026-12-22",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "e4fcd00e-7584-4d66-8bf4-4ec61f4a3695",
+      "startTime": "08:30:00",
+      "endTime": "10:00:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "4f831f2b-cbff-4683-818d-e5c2d7f9b1ce",
+        "courseName": "International Financial Management",
+        "courseCode": "IFM"
+      },
+      "courseOfferId": "5be9d32c-30f0-445c-a321-e65ce061b8a7",
+      "courseOfferCode": "IFMBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "8b71de27-e1aa-4380-a8a8-f2ad7b47e375",
+        "prefix": "Dr.",
+        "userId": "ed5da99d-5799-4dc7-a3c0-a509cc30afdb",
+        "firstName": "Trilochan",
+        "middleName": null,
+        "lastName": "Tripathy"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
         }
       ]
     },
@@ -6244,58 +7492,6 @@
       ]
     },
     {
-      "sessionId": "4f1b6e27-8177-4e6b-a210-851bce7d4a3c",
-      "classDate": "2027-02-10",
-      "status": "scheduled",
-      "isCancelled": false,
-      "cancelReason": null,
-      "isRescheduled": false,
-      "originalDate": null,
-      "originalStartTime": null,
-      "originalEndTime": null,
-      "remarks": null,
-      "courseOfferFacultySectionId": "e4fcd00e-7584-4d66-8bf4-4ec61f4a3695",
-      "startTime": "12:10:00",
-      "endTime": "13:40:00",
-      "venue": {
-        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
-        "name": "MCR 07",
-        "code": "MCR-07",
-        "building": "Academic Building"
-      },
-      "course": {
-        "id": "4f831f2b-cbff-4683-818d-e5c2d7f9b1ce",
-        "courseName": "International Financial Management",
-        "courseCode": "IFM"
-      },
-      "courseOfferId": "5be9d32c-30f0-445c-a321-e65ce061b8a7",
-      "courseOfferCode": "IFMBD25-6",
-      "courseOfferType": "Elective",
-      "faculty": {
-        "id": "8b71de27-e1aa-4380-a8a8-f2ad7b47e375",
-        "prefix": "Dr.",
-        "userId": "ed5da99d-5799-4dc7-a3c0-a509cc30afdb",
-        "firstName": "Trilochan",
-        "middleName": null,
-        "lastName": "Tripathy"
-      },
-      "sectionKind": "elective",
-      "section": {
-        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
-        "sectionName": "BD25-6-EFG",
-        "sectionCode": "BD25-6-EFG"
-      },
-      "batch": null,
-      "program": null,
-      "attendingSections": [
-        {
-          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
-          "sectionName": "BD25-6-EFG",
-          "sectionCode": "BD25-6-EFG"
-        }
-      ]
-    },
-    {
       "sessionId": "9d8c5c8a-3509-4adb-9988-2b6407ce76f0",
       "classDate": "2027-02-10",
       "status": "scheduled",
@@ -6400,110 +7596,6 @@
       ]
     },
     {
-      "sessionId": "146ce12c-f100-4b81-89d6-55887b7da86c",
-      "classDate": "2027-02-11",
-      "status": "scheduled",
-      "isCancelled": false,
-      "cancelReason": null,
-      "isRescheduled": false,
-      "originalDate": null,
-      "originalStartTime": null,
-      "originalEndTime": null,
-      "remarks": null,
-      "courseOfferFacultySectionId": "e4fcd00e-7584-4d66-8bf4-4ec61f4a3695",
-      "startTime": "10:20:00",
-      "endTime": "11:50:00",
-      "venue": {
-        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
-        "name": "MCR 07",
-        "code": "MCR-07",
-        "building": "Academic Building"
-      },
-      "course": {
-        "id": "4f831f2b-cbff-4683-818d-e5c2d7f9b1ce",
-        "courseName": "International Financial Management",
-        "courseCode": "IFM"
-      },
-      "courseOfferId": "5be9d32c-30f0-445c-a321-e65ce061b8a7",
-      "courseOfferCode": "IFMBD25-6",
-      "courseOfferType": "Elective",
-      "faculty": {
-        "id": "8b71de27-e1aa-4380-a8a8-f2ad7b47e375",
-        "prefix": "Dr.",
-        "userId": "ed5da99d-5799-4dc7-a3c0-a509cc30afdb",
-        "firstName": "Trilochan",
-        "middleName": null,
-        "lastName": "Tripathy"
-      },
-      "sectionKind": "elective",
-      "section": {
-        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
-        "sectionName": "BD25-6-EFG",
-        "sectionCode": "BD25-6-EFG"
-      },
-      "batch": null,
-      "program": null,
-      "attendingSections": [
-        {
-          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
-          "sectionName": "BD25-6-EFG",
-          "sectionCode": "BD25-6-EFG"
-        }
-      ]
-    },
-    {
-      "sessionId": "d7f91f3d-3f5d-4ea7-a8d2-79612e31480b",
-      "classDate": "2027-02-11",
-      "status": "scheduled",
-      "isCancelled": false,
-      "cancelReason": null,
-      "isRescheduled": false,
-      "originalDate": null,
-      "originalStartTime": null,
-      "originalEndTime": null,
-      "remarks": null,
-      "courseOfferFacultySectionId": "e4fcd00e-7584-4d66-8bf4-4ec61f4a3695",
-      "startTime": "12:10:00",
-      "endTime": "13:40:00",
-      "venue": {
-        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
-        "name": "MCR 07",
-        "code": "MCR-07",
-        "building": "Academic Building"
-      },
-      "course": {
-        "id": "4f831f2b-cbff-4683-818d-e5c2d7f9b1ce",
-        "courseName": "International Financial Management",
-        "courseCode": "IFM"
-      },
-      "courseOfferId": "5be9d32c-30f0-445c-a321-e65ce061b8a7",
-      "courseOfferCode": "IFMBD25-6",
-      "courseOfferType": "Elective",
-      "faculty": {
-        "id": "8b71de27-e1aa-4380-a8a8-f2ad7b47e375",
-        "prefix": "Dr.",
-        "userId": "ed5da99d-5799-4dc7-a3c0-a509cc30afdb",
-        "firstName": "Trilochan",
-        "middleName": null,
-        "lastName": "Tripathy"
-      },
-      "sectionKind": "elective",
-      "section": {
-        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
-        "sectionName": "BD25-6-EFG",
-        "sectionCode": "BD25-6-EFG"
-      },
-      "batch": null,
-      "program": null,
-      "attendingSections": [
-        {
-          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
-          "sectionName": "BD25-6-EFG",
-          "sectionCode": "BD25-6-EFG"
-        }
-      ]
-    },
-    {
       "sessionId": "913a8d99-7304-443c-935e-bcafecd8aeac",
       "classDate": "2027-02-11",
       "status": "scheduled",
@@ -6552,58 +7644,6 @@
           "id": "5f98835b-51ce-4519-9fd4-24d3d48d5a70",
           "sectionName": "BD25-6-F",
           "sectionCode": "BD25-6-F"
-        }
-      ]
-    },
-    {
-      "sessionId": "df7c6108-f0df-4b23-b194-ab2efbb48467",
-      "classDate": "2027-02-12",
-      "status": "scheduled",
-      "isCancelled": false,
-      "cancelReason": null,
-      "isRescheduled": false,
-      "originalDate": null,
-      "originalStartTime": null,
-      "originalEndTime": null,
-      "remarks": null,
-      "courseOfferFacultySectionId": "e4fcd00e-7584-4d66-8bf4-4ec61f4a3695",
-      "startTime": "10:20:00",
-      "endTime": "11:50:00",
-      "venue": {
-        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
-        "name": "MCR 07",
-        "code": "MCR-07",
-        "building": "Academic Building"
-      },
-      "course": {
-        "id": "4f831f2b-cbff-4683-818d-e5c2d7f9b1ce",
-        "courseName": "International Financial Management",
-        "courseCode": "IFM"
-      },
-      "courseOfferId": "5be9d32c-30f0-445c-a321-e65ce061b8a7",
-      "courseOfferCode": "IFMBD25-6",
-      "courseOfferType": "Elective",
-      "faculty": {
-        "id": "8b71de27-e1aa-4380-a8a8-f2ad7b47e375",
-        "prefix": "Dr.",
-        "userId": "ed5da99d-5799-4dc7-a3c0-a509cc30afdb",
-        "firstName": "Trilochan",
-        "middleName": null,
-        "lastName": "Tripathy"
-      },
-      "sectionKind": "elective",
-      "section": {
-        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
-        "sectionName": "BD25-6-EFG",
-        "sectionCode": "BD25-6-EFG"
-      },
-      "batch": null,
-      "program": null,
-      "attendingSections": [
-        {
-          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
-          "sectionName": "BD25-6-EFG",
-          "sectionCode": "BD25-6-EFG"
         }
       ]
     },
@@ -12778,58 +13818,6 @@
         "firstName": "Prantik",
         "middleName": null,
         "lastName": "Ray"
-      },
-      "sectionKind": "elective",
-      "section": {
-        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
-        "sectionName": "BD25-6-EFG",
-        "sectionCode": "BD25-6-EFG"
-      },
-      "batch": null,
-      "program": null,
-      "attendingSections": [
-        {
-          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
-          "sectionName": "BD25-6-EFG",
-          "sectionCode": "BD25-6-EFG"
-        }
-      ]
-    },
-    {
-      "sessionId": "6a49d41f-5bab-435c-918e-d82ddc4d14a5",
-      "classDate": "2026-12-29",
-      "status": "scheduled",
-      "isCancelled": false,
-      "cancelReason": null,
-      "isRescheduled": false,
-      "originalDate": null,
-      "originalStartTime": null,
-      "originalEndTime": null,
-      "remarks": null,
-      "courseOfferFacultySectionId": "6d91f36d-57b8-4bf9-97f7-13a887dfcb51",
-      "startTime": "20:00:00",
-      "endTime": "21:30:00",
-      "venue": {
-        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
-        "name": "MCR 07",
-        "code": "MCR-07",
-        "building": "Academic Building"
-      },
-      "course": {
-        "id": "9d6e9136-feb1-4db9-9000-d692abe36782",
-        "courseName": "Sustainable Finance and Climate Risk",
-        "courseCode": "SFCR"
-      },
-      "courseOfferId": "31398abb-d981-403e-a21a-ad61fa025a97",
-      "courseOfferCode": "SFCRBD25-6",
-      "courseOfferType": "Elective",
-      "faculty": {
-        "id": "bfbe1044-d7c0-4a99-b06d-218f131d7a68",
-        "prefix": "Dr",
-        "userId": "1646535d-186d-4559-90ac-374b26f8c3c4",
-        "firstName": "Vaibhav",
-        "middleName": null,
-        "lastName": "Lalwani"
       },
       "sectionKind": "elective",
       "section": {
