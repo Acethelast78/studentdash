@@ -69,80 +69,80 @@ MASTER_TERM6_COURSES = {
     'ASP': {
         'code': 'ASPBD25-6',
         'name': 'Advertising and Sales Promotion',
-        'faculty': '',
-        'ta': ''
+        'faculty': 'Dr Madhu Mandal',
+        'ta': 'Vanshika Saluja'
     },
     'ENV': {
         'code': 'ENVBD25-6',
         'name': 'Entrepreneurship and New Ventures',
-        'faculty': '',
-        'ta': ''
+        'faculty': 'Dr. Dibyendu Sharma',
+        'ta': 'Shubham Kumar Singh'
     },
     'ERP': {
         'code': 'ERPBD25-6',
         'name': 'Enterprise Resource Planning',
         'faculty': 'Prof Atanu Ghosh',
-        'ta': ''
+        'ta': 'Nupur Ghosh'
     },
     'FAPC': {
         'code': 'FAPCBD25-6',
         'name': 'Financial Analysis, Planning and Control',
-        'faculty': 'Dr Santoshkumar Sangem',
-        'ta': ''
+        'faculty': 'Dr Santoshkumar Prakash Sangem & Dr. Arif Ahmed',
+        'ta': 'Souparna Biswas'
     },
     'IFM': {
         'code': 'IFMBD25-6',
         'name': 'International Financial Management',
         'faculty': 'Dr. Trilochan Tripathy',
-        'ta': ''
+        'ta': 'Shubham Kumar Singh'
     },
     'INL': {
         'code': 'INLBD25-6',
         'name': 'International Logistics',
-        'faculty': '',
-        'ta': ''
+        'faculty': 'Prof. Abhishek Chakraborty',
+        'ta': 'Sunita Gabriel Khandare & Nupur Ghosh'
     },
     'MASD': {
         'code': 'MASDBD25-6',
         'name': 'Marketing Analytics: Storytelling with Data',
         'faculty': 'Dr. Giridhar Ramachandran',
-        'ta': ''
+        'ta': 'Amna Bibi & Chandrima Das Gupta'
     },
     'MI4E': {
         'code': 'MI4EBD25-6',
         'name': 'Managing Industry 4.0 Ecosystem',
-        'faculty': '',
-        'ta': ''
+        'faculty': 'Prof Atanu Ghosh, Dr Dipankar Bose, Dr Kushal Saha & Prof. Abhishek Chakraborty',
+        'ta': 'Nupur Ghosh & Sunita Gabriel Khandare'
     },
     'MKCI': {
         'code': 'MKCIBD25-6',
         'name': 'Marketing of Creative Industries',
-        'faculty': '',
-        'ta': ''
+        'faculty': 'Prof. Chandradeep Mitra',
+        'ta': 'Neha Vandana Minz, Sneha Raichel & Chandrima Das Gupta'
     },
     'PPC': {
         'code': 'PPCBD25-6',
         'name': 'Production Planning and Control',
-        'faculty': '',
-        'ta': ''
+        'faculty': 'Prof Rajiv Misra & Dr J Ajith Kumar',
+        'ta': 'Akanksha Tripathi & Kumudini Aind'
     },
     'SFCR': {
         'code': 'SFCRBD25-6',
         'name': 'Sustainable Finance and Climate Risk',
-        'faculty': '',
-        'ta': ''
+        'faculty': 'Dr. Prantik Ray & Dr Vaibhav Lalwani',
+        'ta': 'Souparna Biswas & Ruchika Michael'
     },
     'SIS': {
         'code': 'SISBD25-6',
         'name': 'Strategy Implementation through Simulation',
-        'faculty': '',
-        'ta': ''
+        'faculty': 'Dr. Munish Kumar Thakur',
+        'ta': 'Souparna Biswas'
     },
     'SMK': {
         'code': 'SMKBD25-6',
         'name': 'Services Marketing Management',
-        'faculty': '',
-        'ta': ''
+        'faculty': 'Dr. Shubhomoy Banerjee',
+        'ta': 'Akanksha Tripathi'
     }
 }
 
@@ -436,11 +436,11 @@ def convert_sessions_to_csv(sessions, out_csv_path=CSV_OUTPUT_NAME):
             target_code = MASTER_TERM6_COURSES[ckey]['code']
             
         if target_code and target_code in course_metadata:
-            if faculty_name:
+            if faculty_name and not course_metadata[target_code]['faculty']:
                 course_metadata[target_code]['faculty'] = faculty_name
             if name and not course_metadata[target_code]['name']:
                 course_metadata[target_code]['name'] = name
-            if ta_name:
+            if ta_name and not course_metadata[target_code]['ta']:
                 course_metadata[target_code]['ta'] = ta_name
         else:
             if offer_code and offer_code != 'BD25-6':
