@@ -1,7 +1,7 @@
 {
-  "last_synced_time": "05:50 PM",
-  "last_synced_full": "16-Dec-2026 05:50 PM IST",
-  "total_sessions": 312,
+  "last_synced_time": "12:43 PM",
+  "last_synced_full": "17-Dec-2026 12:43 PM IST",
+  "total_sessions": 315,
   "data": [
     {
       "sessionId": "dd29ef68-e33b-4d4d-ae21-240c5ab2011c",
@@ -4478,110 +4478,6 @@
     {
       "sessionId": "a7ef9b79-8d95-4ba3-96dc-bb3d514459c8",
       "classDate": "2026-12-16",
-      "status": "scheduled",
-      "isCancelled": false,
-      "cancelReason": null,
-      "isRescheduled": false,
-      "originalDate": null,
-      "originalStartTime": null,
-      "originalEndTime": null,
-      "remarks": null,
-      "courseOfferFacultySectionId": "e4fcd00e-7584-4d66-8bf4-4ec61f4a3695",
-      "startTime": "12:10:00",
-      "endTime": "13:40:00",
-      "venue": {
-        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
-        "name": "MCR 07",
-        "code": "MCR-07",
-        "building": "Academic Building"
-      },
-      "course": {
-        "id": "4f831f2b-cbff-4683-818d-e5c2d7f9b1ce",
-        "courseName": "International Financial Management",
-        "courseCode": "IFM"
-      },
-      "courseOfferId": "5be9d32c-30f0-445c-a321-e65ce061b8a7",
-      "courseOfferCode": "IFMBD25-6",
-      "courseOfferType": "Elective",
-      "faculty": {
-        "id": "8b71de27-e1aa-4380-a8a8-f2ad7b47e375",
-        "prefix": "Dr",
-        "userId": "ed5da99d-5799-4dc7-a3c0-a509cc30afdb",
-        "firstName": "Trilochan",
-        "middleName": null,
-        "lastName": "Tripathy"
-      },
-      "sectionKind": "elective",
-      "section": {
-        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
-        "sectionName": "BD25-6-EFG",
-        "sectionCode": "BD25-6-EFG"
-      },
-      "batch": null,
-      "program": null,
-      "attendingSections": [
-        {
-          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
-          "sectionName": "BD25-6-EFG",
-          "sectionCode": "BD25-6-EFG"
-        }
-      ]
-    },
-    {
-      "sessionId": "3c4f8aa9-94ff-4531-a825-0c252d810729",
-      "classDate": "2026-12-17",
-      "status": "scheduled",
-      "isCancelled": false,
-      "cancelReason": null,
-      "isRescheduled": false,
-      "originalDate": null,
-      "originalStartTime": null,
-      "originalEndTime": null,
-      "remarks": null,
-      "courseOfferFacultySectionId": "e4fcd00e-7584-4d66-8bf4-4ec61f4a3695",
-      "startTime": "10:20:00",
-      "endTime": "11:50:00",
-      "venue": {
-        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
-        "name": "MCR 07",
-        "code": "MCR-07",
-        "building": "Academic Building"
-      },
-      "course": {
-        "id": "4f831f2b-cbff-4683-818d-e5c2d7f9b1ce",
-        "courseName": "International Financial Management",
-        "courseCode": "IFM"
-      },
-      "courseOfferId": "5be9d32c-30f0-445c-a321-e65ce061b8a7",
-      "courseOfferCode": "IFMBD25-6",
-      "courseOfferType": "Elective",
-      "faculty": {
-        "id": "8b71de27-e1aa-4380-a8a8-f2ad7b47e375",
-        "prefix": "Dr",
-        "userId": "ed5da99d-5799-4dc7-a3c0-a509cc30afdb",
-        "firstName": "Trilochan",
-        "middleName": null,
-        "lastName": "Tripathy"
-      },
-      "sectionKind": "elective",
-      "section": {
-        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
-        "sectionName": "BD25-6-EFG",
-        "sectionCode": "BD25-6-EFG"
-      },
-      "batch": null,
-      "program": null,
-      "attendingSections": [
-        {
-          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
-          "sectionName": "BD25-6-EFG",
-          "sectionCode": "BD25-6-EFG"
-        }
-      ]
-    },
-    {
-      "sessionId": "1fda31bf-fd78-4a63-8fd5-c9c7c446dda1",
-      "classDate": "2026-12-17",
       "status": "scheduled",
       "isCancelled": false,
       "cancelReason": null,
@@ -13784,58 +13680,6 @@
       ]
     },
     {
-      "sessionId": "6d8206d4-5359-4274-be57-d6d1ebb6af00",
-      "classDate": "2026-12-29",
-      "status": "scheduled",
-      "isCancelled": false,
-      "cancelReason": null,
-      "isRescheduled": false,
-      "originalDate": null,
-      "originalStartTime": null,
-      "originalEndTime": null,
-      "remarks": null,
-      "courseOfferFacultySectionId": "ca4c28c3-280d-4524-aa23-7ba3fa6d71bd",
-      "startTime": "10:20:00",
-      "endTime": "11:50:00",
-      "venue": {
-        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
-        "name": "MCR 07",
-        "code": "MCR-07",
-        "building": "Academic Building"
-      },
-      "course": {
-        "id": "9d6e9136-feb1-4db9-9000-d692abe36782",
-        "courseName": "Sustainable Finance and Climate Risk",
-        "courseCode": "SFCR"
-      },
-      "courseOfferId": "31398abb-d981-403e-a21a-ad61fa025a97",
-      "courseOfferCode": "SFCRBD25-6",
-      "courseOfferType": "Elective",
-      "faculty": {
-        "id": "18a44374-f7bc-4da2-a506-d91889c50c8d",
-        "prefix": "Dr.",
-        "userId": "d53c2c2d-bdb5-4653-a19b-0d4f19c0ee10",
-        "firstName": "Prantik",
-        "middleName": null,
-        "lastName": "Ray"
-      },
-      "sectionKind": "elective",
-      "section": {
-        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
-        "sectionName": "BD25-6-EFG",
-        "sectionCode": "BD25-6-EFG"
-      },
-      "batch": null,
-      "program": null,
-      "attendingSections": [
-        {
-          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
-          "sectionName": "BD25-6-EFG",
-          "sectionCode": "BD25-6-EFG"
-        }
-      ]
-    },
-    {
       "sessionId": "dd8d7422-40b4-4782-ad99-b80b4f817325",
       "classDate": "2026-12-30",
       "status": "scheduled",
@@ -13870,110 +13714,6 @@
         "firstName": "Rajiv",
         "middleName": null,
         "lastName": "Misra"
-      },
-      "sectionKind": "elective",
-      "section": {
-        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
-        "sectionName": "BD25-6-EFG",
-        "sectionCode": "BD25-6-EFG"
-      },
-      "batch": null,
-      "program": null,
-      "attendingSections": [
-        {
-          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
-          "sectionName": "BD25-6-EFG",
-          "sectionCode": "BD25-6-EFG"
-        }
-      ]
-    },
-    {
-      "sessionId": "b4a53224-8932-4845-abe1-1c9e6ed02c1b",
-      "classDate": "2026-12-30",
-      "status": "scheduled",
-      "isCancelled": false,
-      "cancelReason": null,
-      "isRescheduled": false,
-      "originalDate": null,
-      "originalStartTime": null,
-      "originalEndTime": null,
-      "remarks": null,
-      "courseOfferFacultySectionId": "ca4c28c3-280d-4524-aa23-7ba3fa6d71bd",
-      "startTime": "10:20:00",
-      "endTime": "11:50:00",
-      "venue": {
-        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
-        "name": "MCR 07",
-        "code": "MCR-07",
-        "building": "Academic Building"
-      },
-      "course": {
-        "id": "9d6e9136-feb1-4db9-9000-d692abe36782",
-        "courseName": "Sustainable Finance and Climate Risk",
-        "courseCode": "SFCR"
-      },
-      "courseOfferId": "31398abb-d981-403e-a21a-ad61fa025a97",
-      "courseOfferCode": "SFCRBD25-6",
-      "courseOfferType": "Elective",
-      "faculty": {
-        "id": "18a44374-f7bc-4da2-a506-d91889c50c8d",
-        "prefix": "Dr.",
-        "userId": "d53c2c2d-bdb5-4653-a19b-0d4f19c0ee10",
-        "firstName": "Prantik",
-        "middleName": null,
-        "lastName": "Ray"
-      },
-      "sectionKind": "elective",
-      "section": {
-        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
-        "sectionName": "BD25-6-EFG",
-        "sectionCode": "BD25-6-EFG"
-      },
-      "batch": null,
-      "program": null,
-      "attendingSections": [
-        {
-          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
-          "sectionName": "BD25-6-EFG",
-          "sectionCode": "BD25-6-EFG"
-        }
-      ]
-    },
-    {
-      "sessionId": "27d1e2b5-9722-45c4-bf26-5ef35f60a931",
-      "classDate": "2026-12-30",
-      "status": "scheduled",
-      "isCancelled": false,
-      "cancelReason": null,
-      "isRescheduled": false,
-      "originalDate": null,
-      "originalStartTime": null,
-      "originalEndTime": null,
-      "remarks": null,
-      "courseOfferFacultySectionId": "ca4c28c3-280d-4524-aa23-7ba3fa6d71bd",
-      "startTime": "12:10:00",
-      "endTime": "13:40:00",
-      "venue": {
-        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
-        "name": "MCR 07",
-        "code": "MCR-07",
-        "building": "Academic Building"
-      },
-      "course": {
-        "id": "9d6e9136-feb1-4db9-9000-d692abe36782",
-        "courseName": "Sustainable Finance and Climate Risk",
-        "courseCode": "SFCR"
-      },
-      "courseOfferId": "31398abb-d981-403e-a21a-ad61fa025a97",
-      "courseOfferCode": "SFCRBD25-6",
-      "courseOfferType": "Elective",
-      "faculty": {
-        "id": "18a44374-f7bc-4da2-a506-d91889c50c8d",
-        "prefix": "Dr.",
-        "userId": "d53c2c2d-bdb5-4653-a19b-0d4f19c0ee10",
-        "firstName": "Prantik",
-        "middleName": null,
-        "lastName": "Ray"
       },
       "sectionKind": "elective",
       "section": {
@@ -14338,6 +14078,58 @@
         "firstName": "Rajiv",
         "middleName": null,
         "lastName": "Misra"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "0fb9e2ea-15fb-4f4a-8d5e-d0401532285d",
+      "classDate": "2027-01-18",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "6d91f36d-57b8-4bf9-97f7-13a887dfcb51",
+      "startTime": "10:20:00",
+      "endTime": "11:50:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "9d6e9136-feb1-4db9-9000-d692abe36782",
+        "courseName": "Sustainable Finance and Climate Risk",
+        "courseCode": "SFCR"
+      },
+      "courseOfferId": "31398abb-d981-403e-a21a-ad61fa025a97",
+      "courseOfferCode": "SFCRBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "bfbe1044-d7c0-4a99-b06d-218f131d7a68",
+        "prefix": "Dr",
+        "userId": "1646535d-186d-4559-90ac-374b26f8c3c4",
+        "firstName": "Vaibhav",
+        "middleName": null,
+        "lastName": "Lalwani"
       },
       "sectionKind": "elective",
       "section": {
@@ -14754,6 +14546,214 @@
         "firstName": "Rajiv",
         "middleName": null,
         "lastName": "Misra"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "c2b00261-ff51-462c-92ff-8f2f38712319",
+      "classDate": "2027-02-12",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "ca4c28c3-280d-4524-aa23-7ba3fa6d71bd",
+      "startTime": "12:10:00",
+      "endTime": "13:40:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "9d6e9136-feb1-4db9-9000-d692abe36782",
+        "courseName": "Sustainable Finance and Climate Risk",
+        "courseCode": "SFCR"
+      },
+      "courseOfferId": "31398abb-d981-403e-a21a-ad61fa025a97",
+      "courseOfferCode": "SFCRBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "18a44374-f7bc-4da2-a506-d91889c50c8d",
+        "prefix": "Dr.",
+        "userId": "d53c2c2d-bdb5-4653-a19b-0d4f19c0ee10",
+        "firstName": "Prantik",
+        "middleName": null,
+        "lastName": "Ray"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "0075c705-bcfb-4db2-9acc-60c399aa5f44",
+      "classDate": "2027-02-12",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "ca4c28c3-280d-4524-aa23-7ba3fa6d71bd",
+      "startTime": "14:45:00",
+      "endTime": "16:15:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "9d6e9136-feb1-4db9-9000-d692abe36782",
+        "courseName": "Sustainable Finance and Climate Risk",
+        "courseCode": "SFCR"
+      },
+      "courseOfferId": "31398abb-d981-403e-a21a-ad61fa025a97",
+      "courseOfferCode": "SFCRBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "18a44374-f7bc-4da2-a506-d91889c50c8d",
+        "prefix": "Dr.",
+        "userId": "d53c2c2d-bdb5-4653-a19b-0d4f19c0ee10",
+        "firstName": "Prantik",
+        "middleName": null,
+        "lastName": "Ray"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "d50deb38-712f-4b86-bd72-a93cd147f1cf",
+      "classDate": "2027-02-13",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "ca4c28c3-280d-4524-aa23-7ba3fa6d71bd",
+      "startTime": "10:20:00",
+      "endTime": "11:50:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "9d6e9136-feb1-4db9-9000-d692abe36782",
+        "courseName": "Sustainable Finance and Climate Risk",
+        "courseCode": "SFCR"
+      },
+      "courseOfferId": "31398abb-d981-403e-a21a-ad61fa025a97",
+      "courseOfferCode": "SFCRBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "18a44374-f7bc-4da2-a506-d91889c50c8d",
+        "prefix": "Dr.",
+        "userId": "d53c2c2d-bdb5-4653-a19b-0d4f19c0ee10",
+        "firstName": "Prantik",
+        "middleName": null,
+        "lastName": "Ray"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "3f29db31-6549-446e-a130-530fb1d6df1f",
+      "classDate": "2027-02-13",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "ca4c28c3-280d-4524-aa23-7ba3fa6d71bd",
+      "startTime": "12:10:00",
+      "endTime": "13:40:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "9d6e9136-feb1-4db9-9000-d692abe36782",
+        "courseName": "Sustainable Finance and Climate Risk",
+        "courseCode": "SFCR"
+      },
+      "courseOfferId": "31398abb-d981-403e-a21a-ad61fa025a97",
+      "courseOfferCode": "SFCRBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "18a44374-f7bc-4da2-a506-d91889c50c8d",
+        "prefix": "Dr.",
+        "userId": "d53c2c2d-bdb5-4653-a19b-0d4f19c0ee10",
+        "firstName": "Prantik",
+        "middleName": null,
+        "lastName": "Ray"
       },
       "sectionKind": "elective",
       "section": {
@@ -15552,6 +15552,58 @@
       ]
     },
     {
+      "sessionId": "fd75c2d0-8981-4876-ad64-d4df13efb415",
+      "classDate": "2027-01-22",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "70b2625a-0a29-4410-9e4d-4388f5c65d45",
+      "startTime": "18:15:00",
+      "endTime": "19:45:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "a17b7bdc-288f-4b44-9dc2-9b06a8278508",
+        "courseName": "Strategy Implementation through Simulation",
+        "courseCode": "SIS"
+      },
+      "courseOfferId": "2b97e846-7bd9-44b4-bc5f-287dc82e1af5",
+      "courseOfferCode": "SISBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "10f23d57-52d8-4d86-9530-f8e9fea5046f",
+        "prefix": "Dr.",
+        "userId": "8d4967d4-c3ff-4b38-91f0-c70703203449",
+        "firstName": "Munish Kumar",
+        "middleName": null,
+        "lastName": "Thakur"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
       "sessionId": "6f483615-7892-4a6d-8f52-9bfbd8525659",
       "classDate": "2027-01-22",
       "status": "scheduled",
@@ -15638,6 +15690,110 @@
         "firstName": "Shubhomoy",
         "middleName": null,
         "lastName": "Banerjee"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "960515ae-1e5e-429a-a418-8337c724774f",
+      "classDate": "2027-01-30",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "70b2625a-0a29-4410-9e4d-4388f5c65d45",
+      "startTime": "18:15:00",
+      "endTime": "19:45:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "a17b7bdc-288f-4b44-9dc2-9b06a8278508",
+        "courseName": "Strategy Implementation through Simulation",
+        "courseCode": "SIS"
+      },
+      "courseOfferId": "2b97e846-7bd9-44b4-bc5f-287dc82e1af5",
+      "courseOfferCode": "SISBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "10f23d57-52d8-4d86-9530-f8e9fea5046f",
+        "prefix": "Dr.",
+        "userId": "8d4967d4-c3ff-4b38-91f0-c70703203449",
+        "firstName": "Munish Kumar",
+        "middleName": null,
+        "lastName": "Thakur"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "e1085eaa-9303-4286-b926-104dad7fd033",
+      "classDate": "2027-01-30",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "70b2625a-0a29-4410-9e4d-4388f5c65d45",
+      "startTime": "20:00:00",
+      "endTime": "21:30:00",
+      "venue": {
+        "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
+        "name": "MCR 08",
+        "code": "MCR-08",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "a17b7bdc-288f-4b44-9dc2-9b06a8278508",
+        "courseName": "Strategy Implementation through Simulation",
+        "courseCode": "SIS"
+      },
+      "courseOfferId": "2b97e846-7bd9-44b4-bc5f-287dc82e1af5",
+      "courseOfferCode": "SISBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "10f23d57-52d8-4d86-9530-f8e9fea5046f",
+        "prefix": "Dr.",
+        "userId": "8d4967d4-c3ff-4b38-91f0-c70703203449",
+        "firstName": "Munish Kumar",
+        "middleName": null,
+        "lastName": "Thakur"
       },
       "sectionKind": "elective",
       "section": {

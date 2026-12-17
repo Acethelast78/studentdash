@@ -4,7 +4,7 @@ Monday,14-12-2026,,,,ENV Sec BD25-6-F (MCR-08),ENV Sec BD25-6-E (MCR-07),ASP Sec
 Tuesday,15-12-2026,,,IFM Sec BD25-6-EFG (MCR-07),IFM Sec BD25-6-EFG (MCR-07),SFCR Sec BD25-6-EFG (MCR-07),ASP Sec BD25-6-EFG (MCR-07),FAPC Sec BD25-6-E (MCR-07),FAPC Sec BD25-6-F (MCR-08),,ENVBD25-6,Entrepreneurship and New Ventures,Dr. Dibyendu Sharma,Shubham Kumar Singh
 ,,,,,,,,ENV Sec BD25-6-F (MCR-08),ENV Sec BD25-6-E (MCR-07),,ERPBD25-6,Enterprise Resource Planning,Prof Atanu Ghosh,Nupur Ghosh
 Wednesday,16-12-2026,,,IFM Sec BD25-6-EFG (MCR-07),IFM Sec BD25-6-EFG (MCR-07),,ASP Sec BD25-6-EFG (MCR-07),ASP Sec BD25-6-EFG (MCR-07),,,FAPCBD25-6,"Financial Analysis, Planning and Control",Dr Santoshkumar Prakash Sangem & Dr. Arif Ahmed,Souparna Biswas
-Thursday,17-12-2026,,,IFM Sec BD25-6-EFG (MCR-07),IFM Sec BD25-6-EFG (MCR-07),SFCR Sec BD25-6-EFG (MCR-07),,FAPC Sec BD25-6-E (MCR-07),FAPC Sec BD25-6-F (MCR-08),,IFMBD25-6,International Financial Management,Dr. Trilochan Tripathy,Shubham Kumar Singh
+Thursday,17-12-2026,,,,,SFCR Sec BD25-6-EFG (MCR-07),,FAPC Sec BD25-6-E (MCR-07),FAPC Sec BD25-6-F (MCR-08),,IFMBD25-6,International Financial Management,Dr. Trilochan Tripathy,Shubham Kumar Singh
 Friday,18-12-2026,,IFM Sec BD25-6-EFG (MCR-07),IFM Sec BD25-6-EFG (MCR-07),ENV Sec BD25-6-F (MCR-08),ENV Sec BD25-6-E (MCR-07),,FAPC Sec BD25-6-E (MCR-07),FAPC Sec BD25-6-F (MCR-08),,INLBD25-6,International Logistics,Prof. Abhishek Chakraborty,Sunita Gabriel Khandare & Nupur Ghosh
 Saturday,19-12-2026,,,,,,,SIS Sec BD25-6-EFG (MCR-07),SIS Sec BD25-6-EFG (MCR-07),,MASDBD25-6,Marketing Analytics: Storytelling with Data,Dr. Giridhar Ramachandran,Amna Bibi & Chandrima Das Gupta
 Sunday,20-12-2026,,,,,,,,,,MI4EBD25-6,Managing Industry 4.0 Ecosystem,"Prof Atanu Ghosh, Dr Dipankar Bose, Dr Kushal Saha & Prof. Abhishek Chakraborty",Nupur Ghosh & Sunita Gabriel Khandare
@@ -18,9 +18,9 @@ Saturday,26-12-2026,,,,,,,,,,,,,
 Sunday,27-12-2026,,,,,,,,,,,,,
 Monday,28-12-2026,,PPC Sec BD25-6-EFG (MCR-07),MASD Sec BD25-6-E (MCR-07),MASD Sec BD25-6-F (MCR-08),ENV Sec BD25-6-F (MCR-08),MI4E Sec BD25-6-EFG (MCR-07),ERP Sec BD25-6-E (MCR-07),ERP Sec BD25-6-F (MCR-08),,,,,
 ,,,,,ENV Sec BD25-6-E (MCR-07),,,,,,,,,
-Tuesday,29-12-2026,,PPC Sec BD25-6-EFG (MCR-07),SFCR Sec BD25-6-EFG (MCR-07),,ERP Sec BD25-6-E (MCR-07),MASD Sec BD25-6-E (MCR-07),MI4E Sec BD25-6-EFG (MCR-07),,,,,,
+Tuesday,29-12-2026,,PPC Sec BD25-6-EFG (MCR-07),,,ERP Sec BD25-6-E (MCR-07),MASD Sec BD25-6-E (MCR-07),MI4E Sec BD25-6-EFG (MCR-07),,,,,,
 ,,,,,,MASD Sec BD25-6-F (MCR-08),ERP Sec BD25-6-F (MCR-08),,,,,,,
-Wednesday,30-12-2026,,PPC Sec BD25-6-EFG (MCR-07),SFCR Sec BD25-6-EFG (MCR-07),SFCR Sec BD25-6-EFG (MCR-07),ERP Sec BD25-6-E (MCR-07),MASD Sec BD25-6-E (MCR-07),MI4E Sec BD25-6-EFG (MCR-07),,,,,,
+Wednesday,30-12-2026,,PPC Sec BD25-6-EFG (MCR-07),,,ERP Sec BD25-6-E (MCR-07),MASD Sec BD25-6-E (MCR-07),MI4E Sec BD25-6-EFG (MCR-07),,,,,,
 ,,,,,,MASD Sec BD25-6-F (MCR-08),ERP Sec BD25-6-F (MCR-08),,,,,,,
 Thursday,31-12-2026,,,,,,,,,,,,,
 Friday,01-01-2027,,,,,,,,,,,,,
@@ -44,7 +44,7 @@ Friday,15-01-2027,,,PPC Sec BD25-6-EFG (MCR-07),ERP Sec BD25-6-E (MCR-07),ERP Se
 ,,,,,ENV Sec BD25-6-F (MCR-08),ENV Sec BD25-6-E (MCR-07),,,,,,,,
 Saturday,16-01-2027,,,,ERP Sec BD25-6-E (MCR-07),ERP Sec BD25-6-F (MCR-08),MI4E Sec BD25-6-EFG (MCR-07),SIS Sec BD25-6-EFG (MCR-07),SIS Sec BD25-6-EFG (MCR-07),,,,,
 Sunday,17-01-2027,,,,,,,,,,,,,
-Monday,18-01-2027,,PPC Sec BD25-6-EFG (MCR-08),,ERP Sec BD25-6-E (MCR-07),MASD Sec BD25-6-E (MCR-07),MI4E Sec BD25-6-EFG (MCR-07),FAPC Sec BD25-6-E (MCR-07),FAPC Sec BD25-6-F (MCR-08),,,,,
+Monday,18-01-2027,,PPC Sec BD25-6-EFG (MCR-08),SFCR Sec BD25-6-EFG (MCR-07),ERP Sec BD25-6-E (MCR-07),MASD Sec BD25-6-E (MCR-07),MI4E Sec BD25-6-EFG (MCR-07),FAPC Sec BD25-6-E (MCR-07),FAPC Sec BD25-6-F (MCR-08),,,,,
 ,,,,,MASD Sec BD25-6-F (MCR-08),ERP Sec BD25-6-F (MCR-08),,ENV Sec BD25-6-F (MCR-08),ENV Sec BD25-6-E (MCR-07),,,,,
 Tuesday,19-01-2027,,,SMK Sec BD25-6-EFG (MCR-07),ERP Sec BD25-6-E (MCR-07),MASD Sec BD25-6-E (MCR-07),MI4E Sec BD25-6-EFG (MCR-07),FAPC Sec BD25-6-E (MCR-07),FAPC Sec BD25-6-F (MCR-08),,,,,
 ,,,,,MASD Sec BD25-6-F (MCR-08),ERP Sec BD25-6-F (MCR-08),,,,,,,,
@@ -53,6 +53,7 @@ Wednesday,20-01-2027,,,MASD Sec BD25-6-E (MCR-07),MASD Sec BD25-6-F (MCR-08),MKC
 Thursday,21-01-2027,,MKCI Sec BD25-6-EFG (LCR-01),MKCI Sec BD25-6-EFG (LCR-01),MASD Sec BD25-6-E (MCR-07),MASD Sec BD25-6-F (MCR-08),INL Sec BD25-6-EFG (MCR-08),FAPC Sec BD25-6-E (MCR-07),FAPC Sec BD25-6-F (MCR-08),,,,,
 ,,,,,ENV Sec BD25-6-F (MCR-08),ENV Sec BD25-6-E (MCR-07),SFCR Sec BD25-6-EFG (MCR-07),,,,,,,
 Friday,22-01-2027,,,MASD Sec BD25-6-E (MCR-07),MASD Sec BD25-6-F (MCR-08),SMK Sec BD25-6-EFG (MCR-07),INL Sec BD25-6-EFG (MCR-07),INL Sec BD25-6-EFG (MCR-07),SIS Sec BD25-6-EFG (MCR-08),,,,,
+,,,,,,,,SIS Sec BD25-6-EFG (MCR-08),,,,,,
 Saturday,23-01-2027,,,INL Sec BD25-6-EFG (MCR-07),,,,FAPC Sec BD25-6-E (MCR-07),FAPC Sec BD25-6-F (MCR-08),,,,,
 Sunday,24-01-2027,,,,,,,,,,,,,
 Monday,25-01-2027,,,,,,,FAPC Sec BD25-6-E (MCR-07),FAPC Sec BD25-6-F (MCR-08),,,,,
@@ -62,7 +63,7 @@ Thursday,28-01-2027,,,IFM Sec BD25-6-EFG (MCR-07),IFM Sec BD25-6-EFG (MCR-07),MI
 Friday,29-01-2027,,,SFCR Sec BD25-6-EFG (MCR-07),SFCR Sec BD25-6-EFG (MCR-07),ERP Sec BD25-6-E (MCR-07),ERP Sec BD25-6-F (MCR-08),SMK Sec BD25-6-EFG (MCR-07),,,,,,
 ,,,,,,ENV Sec BD25-6-F (MCR-08),ENV Sec BD25-6-E (MCR-07),,,,,,,
 Saturday,30-01-2027,,,SFCR Sec BD25-6-EFG (MCR-07),SFCR Sec BD25-6-EFG (MCR-07),ERP Sec BD25-6-E (MCR-07),ERP Sec BD25-6-F (MCR-08),INL Sec BD25-6-EFG (MCR-07),INL Sec BD25-6-EFG (MCR-07),,,,,
-,,,,,,ENV Sec BD25-6-F (MCR-08),ENV Sec BD25-6-E (MCR-07),,,,,,,
+,,,,,,ENV Sec BD25-6-F (MCR-08),ENV Sec BD25-6-E (MCR-07),SIS Sec BD25-6-EFG (MCR-08),SIS Sec BD25-6-EFG (MCR-08),,,,,
 Sunday,31-01-2027,,,,,,,,,,,,,
 Monday,01-02-2027,,INL Sec BD25-6-EFG (MCR-07),MASD Sec BD25-6-E (MCR-07),ERP Sec BD25-6-E (MCR-07),ERP Sec BD25-6-F (MCR-08),MI4E Sec BD25-6-EFG (MCR-07),FAPC Sec BD25-6-E (MCR-07),FAPC Sec BD25-6-F (MCR-08),,,,,
 ,,,,MASD Sec BD25-6-F (MCR-08),ENV Sec BD25-6-F (MCR-08),ENV Sec BD25-6-E (MCR-07),,,,,,,,
@@ -81,7 +82,9 @@ Wednesday,10-02-2027,,MKCI Sec BD25-6-EFG (LCR-01),MKCI Sec BD25-6-EFG (LCR-01),
 ,,,,,,ENV Sec BD25-6-F (MCR-08),ENV Sec BD25-6-E (MCR-07),,,,,,,
 Thursday,11-02-2027,,,,,MASD Sec BD25-6-E (MCR-07),MASD Sec BD25-6-F (MCR-08),INL Sec BD25-6-EFG (MCR-07),INL Sec BD25-6-EFG (MCR-07),,,,,
 Friday,12-02-2027,,,SMK Sec BD25-6-EFG (MCR-07),INL Sec BD25-6-EFG (MCR-07),INL Sec BD25-6-EFG (MCR-07),ASP Sec BD25-6-EFG (MCR-07),FAPC Sec BD25-6-E (MCR-07),FAPC Sec BD25-6-F (MCR-08),,,,,
+,,,,,SFCR Sec BD25-6-EFG (MCR-08),SFCR Sec BD25-6-EFG (MCR-08),,,,,,,,
 Saturday,13-02-2027,,,INL Sec BD25-6-EFG (MCR-07),INL Sec BD25-6-EFG (MCR-07),MASD Sec BD25-6-E (MCR-07),MASD Sec BD25-6-F (MCR-08),SIS Sec BD25-6-EFG (MCR-07),SIS Sec BD25-6-EFG (MCR-07),,,,,
+,,,,SFCR Sec BD25-6-EFG (MCR-08),SFCR Sec BD25-6-EFG (MCR-08),,,,,,,,,
 Sunday,14-02-2027,,,,,,,,,,,,,
 Monday,15-02-2027,,,MASD Sec BD25-6-E (MCR-07),MASD Sec BD25-6-F (MCR-08),ENV Sec BD25-6-E (MCR-07),ENV Sec BD25-6-F (MCR-08),SIS Sec BD25-6-EFG (MCR-07),SIS Sec BD25-6-EFG (MCR-07),,,,,
 Tuesday,16-02-2027,,SMK Sec BD25-6-EFG (MCR-07),,ERP Sec BD25-6-E (MCR-07),MASD Sec BD25-6-E (MCR-07),MI4E Sec BD25-6-EFG (MCR-07),ASP Sec BD25-6-EFG (MCR-07),,,,,,
