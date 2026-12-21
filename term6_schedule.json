@@ -1,7 +1,7 @@
 {
-  "last_synced_time": "12:43 PM",
-  "last_synced_full": "21-Dec-2026 12:43 PM IST",
-  "total_sessions": 315,
+  "last_synced_time": "06:36 PM",
+  "last_synced_full": "21-Dec-2026 06:36 PM IST",
+  "total_sessions": 316,
   "data": [
     {
       "sessionId": "dd29ef68-e33b-4d4d-ae21-240c5ab2011c",
@@ -15118,6 +15118,58 @@
         "firstName": "Munish Kumar",
         "middleName": null,
         "lastName": "Thakur"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "240ed349-d172-4491-85db-a77d8813458d",
+      "classDate": "2026-12-30",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "2d50b7dc-85dc-4baf-9f02-fafaed2f1558",
+      "startTime": "12:10:00",
+      "endTime": "13:40:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "fa185ea9-f418-4f07-920e-f761fcd71bab",
+        "courseName": "Services Marketing Management",
+        "courseCode": "SMK"
+      },
+      "courseOfferId": "0b99186a-f842-434b-b656-007d6b0b892a",
+      "courseOfferCode": "SMKBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "95061938-9cce-4c1c-91ca-9796a8dd099b",
+        "prefix": "Dr.",
+        "userId": "1a2f3e53-0ff9-432f-a5fd-2cc606936674",
+        "firstName": "Shubhomoy",
+        "middleName": null,
+        "lastName": "Banerjee"
       },
       "sectionKind": "elective",
       "section": {
