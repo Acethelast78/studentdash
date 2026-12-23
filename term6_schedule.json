@@ -1,7 +1,7 @@
 {
-  "last_synced_time": "12:42 PM",
-  "last_synced_full": "23-Dec-2026 12:42 PM IST",
-  "total_sessions": 316,
+  "last_synced_time": "08:22 PM",
+  "last_synced_full": "23-Dec-2026 08:22 PM IST",
+  "total_sessions": 324,
   "data": [
     {
       "sessionId": "dd29ef68-e33b-4d4d-ae21-240c5ab2011c",
@@ -7078,17 +7078,17 @@
     {
       "sessionId": "d8c6612e-0c32-4ee6-bb9f-cd43b6fbcc3a",
       "classDate": "2027-02-03",
-      "status": "scheduled",
+      "status": "rescheduled",
       "isCancelled": false,
       "cancelReason": null,
-      "isRescheduled": false,
-      "originalDate": null,
-      "originalStartTime": null,
-      "originalEndTime": null,
+      "isRescheduled": true,
+      "originalDate": "2027-02-03",
+      "originalStartTime": "18:15:00",
+      "originalEndTime": "19:45:00",
       "remarks": null,
       "courseOfferFacultySectionId": "a1f77938-0907-41d5-af5b-d48116923459",
-      "startTime": "18:15:00",
-      "endTime": "19:45:00",
+      "startTime": "12:10:00",
+      "endTime": "13:40:00",
       "venue": {
         "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
         "name": "MCR 08",
@@ -15344,8 +15344,8 @@
       ]
     },
     {
-      "sessionId": "9b949771-bc03-454a-a95b-94aaddf37d92",
-      "classDate": "2027-01-15",
+      "sessionId": "436c5f38-191d-47ee-b956-15bead20fecc",
+      "classDate": "2027-01-16",
       "status": "scheduled",
       "isCancelled": false,
       "cancelReason": null,
@@ -15355,8 +15355,8 @@
       "originalEndTime": null,
       "remarks": null,
       "courseOfferFacultySectionId": "2d50b7dc-85dc-4baf-9f02-fafaed2f1558",
-      "startTime": "16:30:00",
-      "endTime": "18:00:00",
+      "startTime": "10:20:00",
+      "endTime": "11:50:00",
       "venue": {
         "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
         "name": "MCR 07",
@@ -15708,6 +15708,214 @@
       ]
     },
     {
+      "sessionId": "c3052cf4-c92f-4d4f-a307-87763a8b02b3",
+      "classDate": "2027-01-23",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "2d50b7dc-85dc-4baf-9f02-fafaed2f1558",
+      "startTime": "12:10:00",
+      "endTime": "13:40:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "fa185ea9-f418-4f07-920e-f761fcd71bab",
+        "courseName": "Services Marketing Management",
+        "courseCode": "SMK"
+      },
+      "courseOfferId": "0b99186a-f842-434b-b656-007d6b0b892a",
+      "courseOfferCode": "SMKBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "95061938-9cce-4c1c-91ca-9796a8dd099b",
+        "prefix": "Dr.",
+        "userId": "1a2f3e53-0ff9-432f-a5fd-2cc606936674",
+        "firstName": "Shubhomoy",
+        "middleName": null,
+        "lastName": "Banerjee"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "d3c3df9f-7b0a-47e7-ae76-eea342bc6207",
+      "classDate": "2027-01-25",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "2d50b7dc-85dc-4baf-9f02-fafaed2f1558",
+      "startTime": "10:20:00",
+      "endTime": "11:50:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "fa185ea9-f418-4f07-920e-f761fcd71bab",
+        "courseName": "Services Marketing Management",
+        "courseCode": "SMK"
+      },
+      "courseOfferId": "0b99186a-f842-434b-b656-007d6b0b892a",
+      "courseOfferCode": "SMKBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "95061938-9cce-4c1c-91ca-9796a8dd099b",
+        "prefix": "Dr.",
+        "userId": "1a2f3e53-0ff9-432f-a5fd-2cc606936674",
+        "firstName": "Shubhomoy",
+        "middleName": null,
+        "lastName": "Banerjee"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "1b2725de-ebe7-4399-bf1b-2f4fcab9b905",
+      "classDate": "2027-01-27",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "2d50b7dc-85dc-4baf-9f02-fafaed2f1558",
+      "startTime": "14:45:00",
+      "endTime": "16:15:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "fa185ea9-f418-4f07-920e-f761fcd71bab",
+        "courseName": "Services Marketing Management",
+        "courseCode": "SMK"
+      },
+      "courseOfferId": "0b99186a-f842-434b-b656-007d6b0b892a",
+      "courseOfferCode": "SMKBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "95061938-9cce-4c1c-91ca-9796a8dd099b",
+        "prefix": "Dr.",
+        "userId": "1a2f3e53-0ff9-432f-a5fd-2cc606936674",
+        "firstName": "Shubhomoy",
+        "middleName": null,
+        "lastName": "Banerjee"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "968c1726-6c8a-44b9-8519-459e7648df9a",
+      "classDate": "2027-01-29",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "2d50b7dc-85dc-4baf-9f02-fafaed2f1558",
+      "startTime": "08:30:00",
+      "endTime": "10:00:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "fa185ea9-f418-4f07-920e-f761fcd71bab",
+        "courseName": "Services Marketing Management",
+        "courseCode": "SMK"
+      },
+      "courseOfferId": "0b99186a-f842-434b-b656-007d6b0b892a",
+      "courseOfferCode": "SMKBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "95061938-9cce-4c1c-91ca-9796a8dd099b",
+        "prefix": "Dr.",
+        "userId": "1a2f3e53-0ff9-432f-a5fd-2cc606936674",
+        "firstName": "Shubhomoy",
+        "middleName": null,
+        "lastName": "Banerjee"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
       "sessionId": "bcfa9509-5c66-4034-a714-76924d6982c0",
       "classDate": "2027-01-29",
       "status": "scheduled",
@@ -15916,6 +16124,110 @@
       ]
     },
     {
+      "sessionId": "989df222-f2c4-43a5-afb8-b6bdfe625192",
+      "classDate": "2027-02-03",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "2d50b7dc-85dc-4baf-9f02-fafaed2f1558",
+      "startTime": "18:15:00",
+      "endTime": "19:45:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "fa185ea9-f418-4f07-920e-f761fcd71bab",
+        "courseName": "Services Marketing Management",
+        "courseCode": "SMK"
+      },
+      "courseOfferId": "0b99186a-f842-434b-b656-007d6b0b892a",
+      "courseOfferCode": "SMKBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "95061938-9cce-4c1c-91ca-9796a8dd099b",
+        "prefix": "Dr.",
+        "userId": "1a2f3e53-0ff9-432f-a5fd-2cc606936674",
+        "firstName": "Shubhomoy",
+        "middleName": null,
+        "lastName": "Banerjee"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "50302612-336f-4301-a7b4-a665c3f61a0f",
+      "classDate": "2027-02-04",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "2d50b7dc-85dc-4baf-9f02-fafaed2f1558",
+      "startTime": "10:20:00",
+      "endTime": "11:50:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "fa185ea9-f418-4f07-920e-f761fcd71bab",
+        "courseName": "Services Marketing Management",
+        "courseCode": "SMK"
+      },
+      "courseOfferId": "0b99186a-f842-434b-b656-007d6b0b892a",
+      "courseOfferCode": "SMKBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "95061938-9cce-4c1c-91ca-9796a8dd099b",
+        "prefix": "Dr.",
+        "userId": "1a2f3e53-0ff9-432f-a5fd-2cc606936674",
+        "firstName": "Shubhomoy",
+        "middleName": null,
+        "lastName": "Banerjee"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
       "sessionId": "caa1df22-68c5-426a-b355-e8d99952ffd0",
       "classDate": "2027-02-05",
       "status": "scheduled",
@@ -15929,6 +16241,110 @@
       "courseOfferFacultySectionId": "2d50b7dc-85dc-4baf-9f02-fafaed2f1558",
       "startTime": "18:15:00",
       "endTime": "19:45:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "fa185ea9-f418-4f07-920e-f761fcd71bab",
+        "courseName": "Services Marketing Management",
+        "courseCode": "SMK"
+      },
+      "courseOfferId": "0b99186a-f842-434b-b656-007d6b0b892a",
+      "courseOfferCode": "SMKBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "95061938-9cce-4c1c-91ca-9796a8dd099b",
+        "prefix": "Dr.",
+        "userId": "1a2f3e53-0ff9-432f-a5fd-2cc606936674",
+        "firstName": "Shubhomoy",
+        "middleName": null,
+        "lastName": "Banerjee"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "ef02a5a9-f1bd-4030-9055-f418993324ec",
+      "classDate": "2027-02-11",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "2d50b7dc-85dc-4baf-9f02-fafaed2f1558",
+      "startTime": "10:20:00",
+      "endTime": "11:50:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "fa185ea9-f418-4f07-920e-f761fcd71bab",
+        "courseName": "Services Marketing Management",
+        "courseCode": "SMK"
+      },
+      "courseOfferId": "0b99186a-f842-434b-b656-007d6b0b892a",
+      "courseOfferCode": "SMKBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "95061938-9cce-4c1c-91ca-9796a8dd099b",
+        "prefix": "Dr.",
+        "userId": "1a2f3e53-0ff9-432f-a5fd-2cc606936674",
+        "firstName": "Shubhomoy",
+        "middleName": null,
+        "lastName": "Banerjee"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
+        }
+      ]
+    },
+    {
+      "sessionId": "bf294afd-635a-453c-a0d6-193e3d3a8901",
+      "classDate": "2027-02-11",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "2d50b7dc-85dc-4baf-9f02-fafaed2f1558",
+      "startTime": "12:10:00",
+      "endTime": "13:40:00",
       "venue": {
         "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
         "name": "MCR 07",
