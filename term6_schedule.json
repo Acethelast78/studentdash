@@ -1,6 +1,6 @@
 {
-  "last_synced_time": "07:59 PM",
-  "last_synced_full": "27-Dec-2026 07:59 PM IST",
+  "last_synced_time": "01:32 PM",
+  "last_synced_full": "28-Dec-2026 01:32 PM IST",
   "total_sessions": 324,
   "data": [
     {
@@ -420,58 +420,6 @@
       ]
     },
     {
-      "sessionId": "8374334f-9349-4d39-8b68-36accace9aa0",
-      "classDate": "2026-12-28",
-      "status": "scheduled",
-      "isCancelled": false,
-      "cancelReason": null,
-      "isRescheduled": false,
-      "originalDate": null,
-      "originalStartTime": null,
-      "originalEndTime": null,
-      "remarks": null,
-      "courseOfferFacultySectionId": "369f2856-995c-4a9e-8d53-badaad20c6f3",
-      "startTime": "16:30:00",
-      "endTime": "18:00:00",
-      "venue": {
-        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
-        "name": "MCR 07",
-        "code": "MCR-07",
-        "building": "Academic Building"
-      },
-      "course": {
-        "id": "947710ed-856d-4df5-8c99-17b1b1d94c4a",
-        "courseName": "Managing Industry 4.0 Ecosystem",
-        "courseCode": "MI4E"
-      },
-      "courseOfferId": "ccf8a9d2-5c55-45df-86d6-0504200123cc",
-      "courseOfferCode": "MI4EBD25-6",
-      "courseOfferType": "Elective",
-      "faculty": {
-        "id": "ba3fccb0-7fea-45ba-95f6-8ce4239a2587",
-        "prefix": "Dr",
-        "userId": "3e560c6c-c7c8-4b38-9560-9af1e37d2627",
-        "firstName": "Dipankar",
-        "middleName": null,
-        "lastName": "Bose"
-      },
-      "sectionKind": "elective",
-      "section": {
-        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
-        "sectionName": "BD25-6-EFG",
-        "sectionCode": "BD25-6-EFG"
-      },
-      "batch": null,
-      "program": null,
-      "attendingSections": [
-        {
-          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
-          "sectionName": "BD25-6-EFG",
-          "sectionCode": "BD25-6-EFG"
-        }
-      ]
-    },
-    {
       "sessionId": "089e213b-3f5d-426e-90ec-c129661fbbe3",
       "classDate": "2026-12-28",
       "status": "scheduled",
@@ -520,6 +468,58 @@
           "id": "0d1adfd2-55eb-4209-b86f-e209ae26b091",
           "sectionName": "BD25-6-E",
           "sectionCode": "BD25-6-E"
+        }
+      ]
+    },
+    {
+      "sessionId": "9e10f42e-8c38-437b-a514-4e7d0cc26e8d",
+      "classDate": "2026-12-28",
+      "status": "scheduled",
+      "isCancelled": false,
+      "cancelReason": null,
+      "isRescheduled": false,
+      "originalDate": null,
+      "originalStartTime": null,
+      "originalEndTime": null,
+      "remarks": null,
+      "courseOfferFacultySectionId": "369f2856-995c-4a9e-8d53-badaad20c6f3",
+      "startTime": "20:00:00",
+      "endTime": "21:30:00",
+      "venue": {
+        "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
+        "name": "MCR 07",
+        "code": "MCR-07",
+        "building": "Academic Building"
+      },
+      "course": {
+        "id": "947710ed-856d-4df5-8c99-17b1b1d94c4a",
+        "courseName": "Managing Industry 4.0 Ecosystem",
+        "courseCode": "MI4E"
+      },
+      "courseOfferId": "ccf8a9d2-5c55-45df-86d6-0504200123cc",
+      "courseOfferCode": "MI4EBD25-6",
+      "courseOfferType": "Elective",
+      "faculty": {
+        "id": "ba3fccb0-7fea-45ba-95f6-8ce4239a2587",
+        "prefix": "Dr",
+        "userId": "3e560c6c-c7c8-4b38-9560-9af1e37d2627",
+        "firstName": "Dipankar",
+        "middleName": null,
+        "lastName": "Bose"
+      },
+      "sectionKind": "elective",
+      "section": {
+        "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+        "sectionName": "BD25-6-EFG",
+        "sectionCode": "BD25-6-EFG"
+      },
+      "batch": null,
+      "program": null,
+      "attendingSections": [
+        {
+          "id": "fbe0ddce-201e-4409-996f-3edbe64af558",
+          "sectionName": "BD25-6-EFG",
+          "sectionCode": "BD25-6-EFG"
         }
       ]
     },
@@ -8222,17 +8222,17 @@
     {
       "sessionId": "ea0ea4e5-e9d1-451b-80fe-49d3da29c251",
       "classDate": "2026-12-28",
-      "status": "scheduled",
+      "status": "rescheduled",
       "isCancelled": false,
       "cancelReason": null,
-      "isRescheduled": false,
-      "originalDate": null,
-      "originalStartTime": null,
-      "originalEndTime": null,
+      "isRescheduled": true,
+      "originalDate": "2026-12-28",
+      "originalStartTime": "20:00:00",
+      "originalEndTime": "21:30:00",
       "remarks": null,
       "courseOfferFacultySectionId": "e65ad6f0-8d8a-4627-8aac-372820edc4ff",
-      "startTime": "20:00:00",
-      "endTime": "21:30:00",
+      "startTime": "16:30:00",
+      "endTime": "18:00:00",
       "venue": {
         "id": "8bab36d7-77ef-4b77-bf96-9d4e351fa854",
         "name": "MCR 08",
@@ -13630,17 +13630,17 @@
     {
       "sessionId": "b73180ac-c96f-4653-b08c-378bb62e3507",
       "classDate": "2026-12-29",
-      "status": "scheduled",
+      "status": "rescheduled",
       "isCancelled": false,
       "cancelReason": null,
-      "isRescheduled": false,
-      "originalDate": null,
-      "originalStartTime": null,
-      "originalEndTime": null,
+      "isRescheduled": true,
+      "originalDate": "2026-12-29",
+      "originalStartTime": "08:30:00",
+      "originalEndTime": "10:00:00",
       "remarks": null,
       "courseOfferFacultySectionId": "01666678-225b-4975-af02-31e18bebc729",
-      "startTime": "08:30:00",
-      "endTime": "10:00:00",
+      "startTime": "10:20:00",
+      "endTime": "11:50:00",
       "venue": {
         "id": "f8ed9228-87b2-40ba-be48-182d5a04ba5f",
         "name": "MCR 07",
@@ -13689,7 +13689,7 @@
       "originalDate": null,
       "originalStartTime": null,
       "originalEndTime": null,
-      "remarks": null,
+      "remarks": "9:15 AM Onwards",
       "courseOfferFacultySectionId": "01666678-225b-4975-af02-31e18bebc729",
       "startTime": "08:30:00",
       "endTime": "10:00:00",
